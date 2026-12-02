@@ -1333,14 +1333,14 @@ msgstr "TITOLI PER EVENTI"
 
 msgid "crystals/info/tab/earn/level/description"
 msgstr ""
-"I Titoli sono ottenibili con veicoli ricercabili di %(level10And11) e veicoli Premium di livello %(level9)\n"
+"I Titoli sono ottenibili con veicoli ricercabili di %(level10And11) e veicoli Premium di %(level9And10)\n"
 "con un indicatore attivo nelle seguenti modalità:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "livello X–XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "Livello IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "livello IX–X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr ""
@@ -1384,12 +1384,18 @@ msgstr "Vittoria"
 
 msgid "crystals/info/tab/get/description"
 msgstr ""
-"Combatti in Battaglie Casuali con veicoli con un indicatore attivo per "
-"guadagnare Titoli. Migliore è la tua posizione nei risultati di battaglia in"
-" ordine di Exp base ottenuta, più Titoli ricevi per la battaglia."
+"Combatti in %(randomBattles)s utilizzando veicoli con un indicatore attivo "
+"per ottenere Titoli. Migliore è la tua posizione nei risultati di battaglia "
+"in ordine di Exp base ottenuta, più Titoli ricevi per la battaglia."
 
-msgid "crystals/info/tab/get/random"
-msgstr "BATTAGLIA CASUALE"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Battaglie Casuali"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Veicoli Premium di livello IX e ricercabili di livello X–XI"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Veicoli Premium di livello X"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Condizioni per il ricevimento"

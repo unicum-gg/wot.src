@@ -1322,14 +1322,14 @@ msgstr "OBLIGACJE ZA WYDARZENIA"
 
 msgid "crystals/info/tab/earn/level/description"
 msgstr ""
-"Obligacje zdobywa się w możliwych do zbadania pojazdach %(level10And11) i pojazdach premium %(level9)\n"
+"Obligacje zdobywa się w możliwych do zbadania pojazdach %(level10And11) i pojazdach premium %(level9And10)\n"
 "z aktywnym wskaźnikiem w następującym trybie:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "poziomów X-XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "IX poziomu"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "poziomów IX-X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr ""
@@ -1373,12 +1373,18 @@ msgstr "Wygrana"
 
 msgid "crystals/info/tab/get/description"
 msgstr ""
-"Walcz w bitwach losowych w pojazdach z aktywnym wskaźnikiem zdobywania "
+"Walcz w %(randomBattles)s w pojazdach z aktywnym wskaźnikiem zdobywania "
 "obligacji. Im wyższe miejsce zajmiesz w wynikach bitwy wg bazowego "
 "doświadczenia, tym więcej obligacji otrzymasz za bitwę."
 
-msgid "crystals/info/tab/get/random"
-msgstr "BITWA LOSOWA"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "bitwach losowych"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Pojazdy premium IX poziomu i pojazdy do zbadania poziomów X-XI"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Pojazdy premium X poziomu"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Warunki otrzymania"

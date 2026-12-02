@@ -1328,14 +1328,14 @@ msgstr "ARVOPAPEREITA TAPAHTUMISTA"
 
 msgid "crystals/info/tab/earn/level/description"
 msgstr ""
-"Arvopapereita ansaitaan seuraavissa pelimuodoissa %(level10And11) vaunuilla ja %(level9) premiumvaunuilla,\n"
+"Arvopapereita ansaitaan seuraavissa pelimuodoissa %(level10And11) vaunuilla ja %(level9And10) premium-vaunuilla,\n"
 "joilla on aktiivinen osoitin seuraavassa pelimuodossa:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "tasojen X–XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "tason IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "tason IX–X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr ""
@@ -1381,13 +1381,19 @@ msgstr "Voitto"
 
 msgid "crystals/info/tab/get/description"
 msgstr ""
-"Taistele satunnaistaisteluita vaunuilla, joilla on arvopapereiden "
+"Taistele %(randomBattles)s vaunuilla, joilla on arvopapereiden "
 "ansaitsemisesta kertova osoitin aktiivisena. Mitä korkeammalle sijoitut "
 "ansaitun peruskokemuksen mukaan, sitä enemmän saat arvopapereita "
 "taistelusta."
 
-msgid "crystals/info/tab/get/random"
-msgstr "SATUNNAISTAISTELU"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "satunnaistaisteluita"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Tason IX premium- ja tasojen X–XI tutkittavat vaunut"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Tason X premium-vaunut"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Ansaitsemisen ehdot"

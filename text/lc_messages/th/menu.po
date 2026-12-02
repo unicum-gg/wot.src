@@ -1311,14 +1311,14 @@ msgstr "พันธบัตรสำหรับกิจกรรม"
 
 msgid "crystals/info/tab/earn/level/description"
 msgstr ""
-"พันธบัตรนั้นได้รับจากพาหนะวิจัยได้ %(level10And11) และพาหนะพิเศษ %(level9) \n"
-"มีเครื่องหมายแสดงในรูปแบบดังต่อไปนี้:"
+"พันธบัตรนั้นได้รับจากพาหนะวิจัยได้ %(level10And11) และพาหนะพิเศษ %(level9And10)\n"
+" มีเครื่องหมายแสดงในรูปแบบดังต่อไปนี้:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "ระดับ X-XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "ระดับ IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "ระดับ IX-X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr ""
@@ -1362,12 +1362,18 @@ msgstr "ชนะ"
 
 msgid "crystals/info/tab/get/description"
 msgstr ""
-"ออกรบในการรบแบบสุ่มด้วยพาหนะที่มีเครื่องหมายหาพันธบัตรใช้งานอยู่ "
+"ออกรบใน %(randomBattles)s ด้วยพาหนะที่มีเครื่องหมายหาพันธบัตรใช้งานอยู่ "
 "ยิ่งคุณได้ตำแหน่งสูงในผลการรบตามประสบการณ์ที่ได้รับเท่าใด "
 "คุณยิ่งได้รับพันธบัตรมากขึ้นเท่านั้น"
 
-msgid "crystals/info/tab/get/random"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
 msgstr "การรบแบบสุ่ม"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "พาหนะพิเศษระดับ IX และพาหนะวิจัยได้ระดับ X-XI"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "พาหนพิเศษระดับ X"
 
 msgid "crystals/info/tab/getTab"
 msgstr "เงื่อนไขการได้รับ"

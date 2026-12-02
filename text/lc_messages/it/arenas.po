@@ -461,6 +461,12 @@ msgstr ""
 msgid "217_er_alaska/name"
 msgstr "Klondike"
 
+msgid "227_gift_defend/name"
+msgstr "Fabbrica delle sorprese"
+
+msgid "229_last_gift_standing_improved/name"
+msgstr "Spazio cartaceo"
+
 msgid "23_westfeld/description"
 msgstr ""
 "Lussureggiante terreno con molte foreste, villaggi sparsi in tutta la mappa "

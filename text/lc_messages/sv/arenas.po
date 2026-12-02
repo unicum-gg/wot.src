@@ -429,6 +429,12 @@ msgstr ""
 msgid "217_er_alaska/name"
 msgstr "Klondike"
 
+msgid "227_gift_defend/name"
+msgstr "Presentfabrik"
+
+msgid "229_last_gift_standing_improved/name"
+msgstr "Pappersrymd"
+
 msgid "23_westfeld/description"
 msgstr ""
 "Lummig terräng med flera skogar och byar utspridda över kartan. En jättelik "

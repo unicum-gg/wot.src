@@ -2248,23 +2248,6 @@ msgstr ""
 msgid "rewardWindow/lootbox/winHeaderText"
 msgstr "Está na hora de descobrir o que está na caixa!"
 
-msgid "rewardWindow/piggyBank/btnLabel"
-msgstr "Afirmativo!"
-
-msgid "rewardWindow/piggyBank/descText"
-msgstr ""
-"Acumulação de créditos suspensa. Estenda a Conta WoT Premium para continuar "
-"a reabastecer a sua Reserva de Créditos."
-
-msgid "rewardWindow/piggyBank/headerText"
-msgstr "Créditos recebidos"
-
-msgid "rewardWindow/piggyBank/subHeaderText"
-msgstr "Reserva de Créditos aberta"
-
-msgid "rewardWindow/piggyBank/winHeaderText"
-msgstr "Parabéns!"
-
 msgid "rewardWindow/twitch0/btnLabel"
 msgstr "SIM, SENHOR!"
 

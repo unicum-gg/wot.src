@@ -1315,14 +1315,14 @@ msgstr "OBVEZNICE ZA AKCIJE"
 
 msgid "crystals/info/tab/earn/level/description"
 msgstr ""
-"Obveznice se zarađuju u %(level10And11) vozilima koja se mogu istražiti i %(level9) premium vozilima\n"
+"Obveznice se zarađuju u %(level10And11)vozilima koja se mogu istražiti i %(level9And10) premium vozilima\n"
 "s aktivnim pokazivačem u slijedećem režimu:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "Razine X-XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "razina IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "Razina IX–X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr ""
@@ -1366,12 +1366,18 @@ msgstr "Pobjeda"
 
 msgid "crystals/info/tab/get/description"
 msgstr ""
-"Borite se u slučajnim bitkama u vozilima s aktivnim pokazivačem za "
+"Borite se u %(randomBattles)s u vozilima s aktivnim pokazivačem za "
 "zarađivanje obveznica. Što vam je viši položaj u rezultatima bitke po "
 "zarađenom osnovnom iskustvu, to ćete više obveznica dobiti."
 
-msgid "crystals/info/tab/get/random"
-msgstr "SLUČAJNA BITKA"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Slučajne bitke"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Premium vozila razine IX i vozila koja se mogu istražiti razine X-XI"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Premium vozila razine X"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Uvjeti za stjecanje"

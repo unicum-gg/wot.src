@@ -402,6 +402,12 @@ msgstr ""
 msgid "217_er_alaska/name"
 msgstr "คลอนไดค์"
 
+msgid "227_gift_defend/name"
+msgstr "โรงงานของขวัญ"
+
+msgid "229_last_gift_standing_improved/name"
+msgstr "ห้วงกระดาษ"
+
 msgid "23_westfeld/description"
 msgstr ""
 "ป่าสมบูรณ์และหมู่บ้านกระจัดกระจายทั่วแผนที่และซากท่อส่งน้ำขนาดยักษ์ในทางตะวันออกของหุบเขา"

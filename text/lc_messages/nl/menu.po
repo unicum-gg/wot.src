@@ -1330,14 +1330,14 @@ msgstr "OBLIGATIES EN EVENEMENTEN"
 
 msgid "crystals/info/tab/earn/level/description"
 msgstr ""
-"Obligaties worden verdiend met %(level10And11) onderzoekbare voertuigen en %(level9) Premium voertuigen\n"
+"Obligaties worden verdiend met %(level10And11) onderzoekbare voertuigen en %(level9And10) Premium voertuigen\n"
 "met een actieve indicator in de volgende modus:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "niveau X-XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "niveau IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "Niveau IX-X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr ""
@@ -1383,13 +1383,19 @@ msgstr "Overwinning"
 
 msgid "crystals/info/tab/get/description"
 msgstr ""
-"Speel Willekeurige gevechten met voertuigen met een actieve indicator om "
+"Speel %(randomBattles)s met voertuigen met een actieve indicator om "
 "obligaties te verdienen. Hoe hoger je met basiservaring in de "
 "gevechtsresultaten eindigt, hoe meer obligaties je voor het gevecht "
 "ontvangt."
 
-msgid "crystals/info/tab/get/random"
-msgstr "WILLEKEURIG GEVECHT"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Willekeurige gevechten"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Niveau IX Premium en niveau X–XI onderzoekbare voertuigen"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Niveau X Premium voertuigen"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Voorwaarden voor het ontvangen"

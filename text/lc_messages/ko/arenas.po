@@ -345,6 +345,12 @@ msgstr ""
 msgid "217_er_alaska/name"
 msgstr "클론다이크"
 
+msgid "227_gift_defend/name"
+msgstr "선물 공장"
+
+msgid "229_last_gift_standing_improved/name"
+msgstr "종이세상"
+
 msgid "23_westfeld/description"
 msgstr ""
 "지역 전체에 울창한 숲과 마을이 흩어져 있으며 골짜기 동쪽으로는 큰 수로가 흐르고 있습니다. 절벽과 언덕이 많아 매복작전에 적합하나 넓은"

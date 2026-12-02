@@ -442,6 +442,12 @@ msgstr ""
 msgid "217_er_alaska/name"
 msgstr "Klondike"
 
+msgid "227_gift_defend/name"
+msgstr "Fabrica de cadouri"
+
+msgid "229_last_gift_standing_improved/name"
+msgstr "Zona de hârtie"
+
 msgid "23_westfeld/description"
 msgstr ""
 "Teren cu vegetaţie abundentă, păduri şi sate răspândite pe suprafaţa hărţii,"

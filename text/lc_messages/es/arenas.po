@@ -465,6 +465,12 @@ msgstr ""
 msgid "217_er_alaska/name"
 msgstr "Klondike"
 
+msgid "227_gift_defend/name"
+msgstr "Fábrica de regalos"
+
+msgid "229_last_gift_standing_improved/name"
+msgstr "Espacio de papel"
+
 msgid "23_westfeld/description"
 msgstr ""
 "Exuberante terreno con bosques, aldeas dispersas por el mapa y un acueducto "

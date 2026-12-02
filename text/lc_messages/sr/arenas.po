@@ -429,6 +429,12 @@ msgstr ""
 msgid "217_er_alaska/name"
 msgstr "Klondajk"
 
+msgid "227_gift_defend/name"
+msgstr "Fabrika poklona"
+
+msgid "229_last_gift_standing_improved/name"
+msgstr "Pejprspejs"
+
 msgid "23_westfeld/description"
 msgstr ""
 "Prelep teren pun šuma i malih sela razbacanih po mapi sa ogromnim oronulim "

@@ -429,6 +429,12 @@ msgstr ""
 msgid "217_er_alaska/name"
 msgstr "Klondike"
 
+msgid "227_gift_defend/name"
+msgstr "Továrna na dárky"
+
+msgid "229_last_gift_standing_improved/name"
+msgstr "Papírový prostor"
+
 msgid "23_westfeld/description"
 msgstr ""
 "Svěží terén s vesnicemi a lesy roztroušenými po celé mapě a obrovským "

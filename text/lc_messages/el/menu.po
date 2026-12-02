@@ -1326,14 +1326,14 @@ msgstr "BONDS ΑΠΟ ΔΙΟΡΓΑΝΩΣΕΙΣ"
 
 msgid "crystals/info/tab/earn/level/description"
 msgstr ""
-"Τα bonds κερδίζονται με οχήματα %(level10And11) και Προνομιακά Οχήματα %(level9)\n"
+"Τα bonds κερδίζονται με οχήματα %(level10And11) και Προνομιακά Οχήματα %(level9And10)\n"
 "στα ακόλουθα είδη μαχών:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "Βαθμίδας X-XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "Βαθμίδας IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "Βαθμίδας IX–X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr ""
@@ -1377,12 +1377,18 @@ msgstr "Νίκη"
 
 msgid "crystals/info/tab/get/description"
 msgstr ""
-"Λάβετε μέρος σε Τυχαίες Μάχες με οχήματα που μπορούν αν κερδίσουν bonds. Όσο"
-" υψηλότερη η θέση με βάση το κερδισμένο base experience, τόσο περισσότερα "
-"bonds κερδίζετε."
+"Λάβετε μέρος σε %(randomBattles)s με οχήματα που μπορούν αν κερδίσουν bonds."
+" Όσο υψηλότερη η θέση με βάση το κερδισμένο base experience, τόσο "
+"περισσότερα bonds κερδίζετε."
 
-msgid "crystals/info/tab/get/random"
-msgstr "ΤΥΧΑΙΑ ΜΑΧΗ"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Τυχαίες Μάχες"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Προνομιακά Οχήματα Βαθμίδας IX και Κανονικά Οχήματα Βαθμίδας X–XI"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Προνομιακά Οχήματα Βαθμίδας X"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Προϋποθέσεις Απονομής"
