@@ -1330,14 +1330,14 @@ msgstr "TÍTULOS POR EVENTOS"
 
 msgid "crystals/info/tab/earn/level/description"
 msgstr ""
-"Os títulos são obtidos em veículos pesquisáveis de nível %(level10And11) e veículos Premium de Nível %(level9)\n"
+"Os títulos são obtidos em veículos pesquisáveis de nível %(level10And11) e veículos Premium de Nível %(level9And10)\n"
 "com um indicador ativo no seguinte modo:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "Nível X-XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "Nível IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "Nível IX-X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr ""
@@ -1381,12 +1381,18 @@ msgstr "Vitória"
 
 msgid "crystals/info/tab/get/description"
 msgstr ""
-"Jogue as Batalhas Aleatórias em veículos com um indicador ativo para ganhar "
-"títulos. Quanto maior a sua posição nos resultados da batalha pela "
-"experiência base obtida, mais títulos você recebe por batalha."
+"Jogue as %(randomBattles)s Batalhas Aleatórias em veículos com um indicador "
+"ativo para ganhar títulos. Quanto maior a sua posição nos resultados da "
+"batalha pela experiência base obtida, mais títulos você recebe por batalha."
 
-msgid "crystals/info/tab/get/random"
-msgstr "BATALHAS ALEATÓRIAS"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Batalhas Aleatórias"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Veículos Premium de Nível IX e Veículos Pesquisáveis de Nível X-XI"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Veículos Premium de Nível X"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Condições para Receber"

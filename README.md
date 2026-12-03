@@ -43,4 +43,4 @@ Catalogues published: `arenas`, `artefacts`, `crew_perks`, `veh_skill_tree`, `me
 | `pt_br` | NA |
 | `zh_cn` | CN |
 
-Client versions: EU 2.4.2.5544, ASIA 2.4.2.5543, NA 2.4.2.5537, CN 2.4.2.5542.
+Client versions: EU 2.4.2.5544, ASIA 2.4.2.5543, NA 2.4.2.5545, CN 2.4.2.5542.
