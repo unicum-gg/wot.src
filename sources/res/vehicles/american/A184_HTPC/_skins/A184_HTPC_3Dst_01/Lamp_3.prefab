@@ -124,7 +124,7 @@
 									<property>
 										<name>RayEnd</name>
 										<value>
-											-0.376 1.289 0
+											-0.376 1.289 -2.18
 											<!--BW_String-->
 										</value>
 									</property>
@@ -190,7 +190,7 @@
 									<property>
 										<name>RayEnd</name>
 										<value>
-											-0.271 1.289 0
+											-0.271 1.289 -2.18
 											<!--BW_String-->
 										</value>
 									</property>
@@ -256,7 +256,7 @@
 									<property>
 										<name>RayEnd</name>
 										<value>
-											-0.167 1.289 0
+											-0.167 1.289 -2.18
 											<!--BW_String-->
 										</value>
 									</property>
@@ -391,7 +391,7 @@
 					<property>
 						<name>Model name</name>
 						<isAsset>true</isAsset>
-						<value>vehicles\american\A184_HTPC\_skins\A184_HTPC_3Dst_01/normal/lod0/Lamp_3.model</value>
+						<value>vehicles/american/A184_HTPC/_skins/A184_HTPC_3Dst_01/normal/lod0/Lamp_3.model</value>
 					</property>
 					<property>
 						<name>Cast Shadows</name>
