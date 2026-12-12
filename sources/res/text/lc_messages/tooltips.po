@@ -8379,6 +8379,20 @@ msgstr "?empty?"
 msgid "notrecruitedtankman/girls_und_panzer_tsuchiya/label"
 msgstr "?empty?"
 
+msgid "notrecruitedtankman/ho27_men/desc"
+msgstr ""
+"You name it, he's played it. Steve Buscemi is a veritable icon of "
+"independent cinema, loved the world over for the authenticity and "
+"vulnerability he brings to every unconventional character. As he turns his "
+"hand to tanking in Holiday Ops 2027, you can expect another cult classic "
+"performance to add to the collection."
+
+msgid "notrecruitedtankman/ho27_men/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ho27_men/label"
+msgstr "Holiday Ops 2027"
+
 msgid "notrecruitedtankman/howToGet"
 msgstr "How to receive:"
 
@@ -8898,6 +8912,17 @@ msgstr ""
 msgid "notrecruitedtankman/ny24_girl_1/label"
 msgstr "Holiday Ops 2024"
 
+msgid "notrecruitedtankman/ny24_girl_1_26/desc"
+msgstr ""
+"Awarded for reaching a certain Festive Atmosphere Level during Holiday Ops "
+"2024."
+
+msgid "notrecruitedtankman/ny24_girl_1_26/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ny24_girl_1_26/label"
+msgstr "Holiday Ops 2024"
+
 msgid "notrecruitedtankman/ny24_girl_2/desc"
 msgstr ""
 "Awarded for reaching a certain Festive Atmosphere Level during Holiday Ops "
@@ -8905,6 +8930,17 @@ msgstr ""
 "and enough experience to train one additional perk to 100%."
 
 msgid "notrecruitedtankman/ny24_girl_2/label"
+msgstr "Holiday Ops 2024"
+
+msgid "notrecruitedtankman/ny24_girl_2_26/desc"
+msgstr ""
+"Awarded for reaching a certain Festive Atmosphere Level during Holiday Ops "
+"2024."
+
+msgid "notrecruitedtankman/ny24_girl_2_26/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ny24_girl_2_26/label"
 msgstr "Holiday Ops 2024"
 
 msgid "notrecruitedtankman/ny24_girl_3/desc"
@@ -9082,6 +9118,69 @@ msgstr "Reach a specific Festive Atmosphere Level."
 
 msgid "notrecruitedtankman/ny26defaultGirl/label"
 msgstr "Holiday Ops 2026"
+
+msgid "notrecruitedtankman/ny27_girl_1/desc"
+msgstr ""
+"Awarded for reaching a certain Festive Atmosphere Level during Holiday Ops "
+"2027. The female crew member has the Brothers in Arms perk trained to 100% "
+"and enough experience to train one additional perk to 100%."
+
+msgid "notrecruitedtankman/ny27_girl_1/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ny27_girl_1/label"
+msgstr "Holiday Ops 2027"
+
+msgid "notrecruitedtankman/ny27_girl_2/desc"
+msgstr ""
+"Awarded for reaching a certain Festive Atmosphere Level during Holiday Ops "
+"2027. The female crew member has the Brothers in Arms perk trained to 100% "
+"and enough experience to train one additional perk to 100%."
+
+msgid "notrecruitedtankman/ny27_girl_2/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ny27_girl_2/label"
+msgstr "Holiday Ops 2027"
+
+msgid "notrecruitedtankman/ny27_girl_3/desc"
+msgstr ""
+"Awarded for reaching a certain Festive Atmosphere Level during Holiday Ops "
+"2027. The female crew member has the Brothers in Arms perk trained to 100% "
+"and enough experience to train one additional perk to 100%."
+
+msgid "notrecruitedtankman/ny27_girl_3/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ny27_girl_3/label"
+msgstr "Holiday Ops 2027"
+
+msgid "notrecruitedtankman/ny27_girl_4/desc"
+msgstr ""
+"Awarded for reaching a certain Festive Atmosphere Level during Holiday Ops "
+"2027. The female crew member has the Brothers in Arms perk trained to 100% "
+"and enough experience to train one additional perk to 100%."
+
+msgid "notrecruitedtankman/ny27_girl_4/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/ny27_girl_4/label"
+msgstr "Holiday Ops 2027"
+
+msgid "notrecruitedtankman/ny27defaultGirl/desc"
+msgstr ""
+"A female crew member is awarded for reaching a specific Festive Atmosphere "
+"Level. The female crew member has the Brothers in Arms perk trained to 100% "
+"and enough experience to train one perk or skill to 100%."
+
+msgid "notrecruitedtankman/ny27defaultGirl/event"
+msgstr "Holiday Ops 2027"
+
+msgid "notrecruitedtankman/ny27defaultGirl/howToGetInfo"
+msgstr "Reach a specific Festive Atmosphere Level."
+
+msgid "notrecruitedtankman/ny27defaultGirl/label"
+msgstr "Holiday Ops 2027"
 
 msgid "notrecruitedtankman/offspring_commander/desc"
 msgstr ""
@@ -11339,7 +11438,87 @@ msgid "notrecruitedtankman/tankmen_bp21_1/howToGetInfo"
 msgstr "?empty?"
 
 msgid "notrecruitedtankman/tankmen_bp21_1/label"
+msgstr "Battle Pass Season XXI"
+
+msgid "notrecruitedtankman/tankmen_bp21_10/desc"
+msgstr ""
+"Raised as an heir to House Atreides, Paul was shaped from birth to lead. On "
+"Arrakis, he endured the fall of his House and overcame the trials of the "
+"desert, rising among the Fremen as Muad'Dib. Now Emperor of the Known "
+"Universe, Paul commands legions of Fremen who have carried his name across "
+"the galaxy in a sweeping conquest. With the Imperium under his rule, Paul "
+"must now preside over the aftermath of the war that made him Emperor and the"
+" legacy forged in his name."
+
+msgid "notrecruitedtankman/tankmen_bp21_10/howToGetInfo"
 msgstr "?empty?"
+
+msgid "notrecruitedtankman/tankmen_bp21_10/label"
+msgstr "Battle Pass: Dune: Part Three"
+
+msgid "notrecruitedtankman/tankmen_bp21_11/desc"
+msgstr ""
+"A Naib of great renown, Stilgar is a warrior, a leader, and one of the "
+"Fremen's most devoted servants of Muad'Dib. Having witnessed Paul Atreides "
+"rise from an outsider on Arrakis to Emperor of the Known Universe, Stilgar's"
+" faith in the Lisan al-Gaib has only grown stronger. Now, he leads the "
+"Fremen legions that carry Muad'Dib's name across the galaxy, fighting in "
+"service of the empire they helped forge. As Paul's conquest gives way to a "
+"new age, Stilgar remains steadfast at his side, a loyal warrior and "
+"unwavering believer in the path of his prophet."
+
+msgid "notrecruitedtankman/tankmen_bp21_11/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/tankmen_bp21_11/label"
+msgstr "Battle Pass: Dune: Part Three"
+
+msgid "notrecruitedtankman/tankmen_bp21_12/desc"
+msgstr ""
+"Alia Atreides was born before she was born. Touched by strange powers while "
+"still within her mother's womb, she entered the world carrying the memories "
+"of those buried long ago. To some, the pre-born are Abomination; a threat "
+"that must be purged. Yet Alia bears her strange inheritance with unnerving "
+"composure, speaking with the certainty of one who has lived many lives "
+"already. Now, alongside her brother Paul, Emperor of the Known Universe, "
+"Alia helps rule the Imperium their House fought to claim."
+
+msgid "notrecruitedtankman/tankmen_bp21_12/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/tankmen_bp21_12/label"
+msgstr "Battle Pass: Dune: Part Three"
+
+msgid "notrecruitedtankman/tankmen_bp21_13/desc"
+msgstr ""
+"No strangers to invaders, they have long known what it means to stand "
+"against those who would claim what is theirs. Now, a new conqueror "
+"approaches, his banner triumphant and his legions without number. Yet the "
+"strength of the enemy matters little to those who refuse to bow. They will "
+"stand together and meet whatever comes with courage and resolve. Let the "
+"conqueror come, for he will find no subjects here."
+
+msgid "notrecruitedtankman/tankmen_bp21_13/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/tankmen_bp21_13/label"
+msgstr "Battle Pass: Dune: Part Three"
+
+msgid "notrecruitedtankman/tankmen_bp21_14/desc"
+msgstr ""
+"Among the legions of Fremen who carry Muad'Dib's name across the galaxy, the"
+" Death Commandos stand apart. Elite warriors bound to their Emperor by "
+"absolute loyalty, they are entrusted with the most dangerous missions and "
+"carry out his will without question. Where others might falter, they "
+"advance. Where others might fear death, they accept it without hesitation. "
+"Few can match their skill, discipline, or devotion, for they live and die in"
+" service to Muad'Dib."
+
+msgid "notrecruitedtankman/tankmen_bp21_14/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/tankmen_bp21_14/label"
+msgstr "Battle Pass: Dune: Part Three"
 
 msgid "notrecruitedtankman/tankmen_bp21_2/desc"
 msgstr ""
@@ -11356,7 +11535,7 @@ msgid "notrecruitedtankman/tankmen_bp21_2/howToGetInfo"
 msgstr "?empty?"
 
 msgid "notrecruitedtankman/tankmen_bp21_2/label"
-msgstr "?empty?"
+msgstr "Battle Pass Season XXI"
 
 msgid "notrecruitedtankman/tankmen_bp21_3/desc"
 msgstr ""
@@ -11372,7 +11551,7 @@ msgid "notrecruitedtankman/tankmen_bp21_3/howToGetInfo"
 msgstr "?empty?"
 
 msgid "notrecruitedtankman/tankmen_bp21_3/label"
-msgstr "?empty?"
+msgstr "Battle Pass Season XXI"
 
 msgid "notrecruitedtankman/tankmen_bp21_4/desc"
 msgstr ""
@@ -11389,7 +11568,7 @@ msgid "notrecruitedtankman/tankmen_bp21_4/howToGetInfo"
 msgstr "?empty?"
 
 msgid "notrecruitedtankman/tankmen_bp21_4/label"
-msgstr "?empty?"
+msgstr "Battle Pass Season XXI"
 
 msgid "notrecruitedtankman/tankmen_bp21_5/desc"
 msgstr ""
@@ -12281,6 +12460,79 @@ msgstr "An Elite Recruit"
 
 msgid "notrecruitedtankman/useBefore"
 msgstr "Available through: %(date)s"
+
+msgid "notrecruitedtankman/wdr26_1/desc"
+msgstr ""
+"Be it through the periscope of a tank or his trusty tactical binoculars, "
+"Stanisław Gawroński has seen everything armored combat can throw his way and"
+" survived it all without so much as a singe on his moustache. That wealth of"
+" experience has molded him into a man with a plan for every eventuality and "
+"an instinctive sense of battlefield timing that keeps him one step ahead of "
+"the enemy."
+
+msgid "notrecruitedtankman/wdr26_1/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/wdr26_1/label"
+msgstr "Well-Deserved Reward"
+
+msgid "notrecruitedtankman/wdr26_2/desc"
+msgstr ""
+"On first glance, Fabrizio Mancini appears the very embodiment of "
+"sprezzatura: oozing a kind of insouciant confidence, he makes the most "
+"demanding of battlefield maneuvers look effortless. But behind that "
+"seemingly natural grace lie years of rigorous training, iron discipline, and"
+" more than a few lucky escapes from some very big explosions."
+
+msgid "notrecruitedtankman/wdr26_2/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/wdr26_2/label"
+msgstr "Well-Deserved Reward"
+
+msgid "notrecruitedtankman/wdr26_3/desc"
+msgstr ""
+"Robert McKinnon is a jack of all tanking trades, and a master of most of "
+"them too. Over his long and decorated service, he's tried his hand at just "
+"about every combat role: bold scouting sorties in light tanks, punishing "
+"frontline melees in heavies, and just about everything in between. Whatever "
+"the orders, you can count on McKinnon to see things through to a triumphant "
+"end."
+
+msgid "notrecruitedtankman/wdr26_3/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/wdr26_3/label"
+msgstr "Well-Deserved Reward"
+
+msgid "notrecruitedtankman/wdr26_4/desc"
+msgstr ""
+"A decorated veteran of many a daring assault, Luo Zhihua thrives in the "
+"thick of the action. Whether the mission has him spearheading an audacious "
+"counterattack, brawling close-quarters against multiple adversaries, or even"
+" putting himself in the line of fire, the unflappable Luo always emerges "
+"apparently unscathed and as impeccably dressed as ever."
+
+msgid "notrecruitedtankman/wdr26_4/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/wdr26_4/label"
+msgstr "Well-Deserved Reward"
+
+msgid "notrecruitedtankman/wdr26_5/desc"
+msgstr ""
+"A renowned sharpshooter in his day, Helmut Lang continues to command the "
+"reverence of allies and the grudging respect of opponents from far beyond "
+"the battlefield. Having long since swapped the crew compartment for the "
+"command center, he now practices the fine art of drawing up battle plans as "
+"carefully calculated and devastatingly precise as his long-range sniper "
+"shots always were."
+
+msgid "notrecruitedtankman/wdr26_5/howToGetInfo"
+msgstr "?empty?"
+
+msgid "notrecruitedtankman/wdr26_5/label"
+msgstr "Well-Deserved Reward"
 
 msgid "notrecruitedtankman/wt2021_boss/desc"
 msgstr ""
@@ -16760,6 +17012,12 @@ msgstr "Bonds limit will be reset in: %(timeLeft)s"
 
 msgid "vehicleCrystal/limitStatus/progress/description"
 msgstr "%(current)s/%(max)s Weekly bonds earning limit"
+
+msgid "vehicleFreeXpReserve/description"
+msgstr "Free Experience Reserve Limit"
+
+msgid "vehicleFreeXpReserve/limitReached"
+msgstr "Free Experience Reserve Limit Reached"
 
 msgid "vehicleIgr/days"
 msgstr "Special ends in, days: %(days)s"
