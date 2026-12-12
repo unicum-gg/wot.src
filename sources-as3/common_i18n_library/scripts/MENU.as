@@ -2757,6 +2757,12 @@ package
       
       public static const MODULEINFO_PARAMS_CRITICALHITCHANCE:String = "#menu:moduleInfo/params/criticalHitChance";
       
+      public static const MODULEINFO_PARAMSSEPARATOR_DASH:String = "#menu:moduleInfo/paramsSeparator/dash";
+      
+      public static const MODULEINFO_PARAMSSEPARATOR_SLASH:String = "#menu:moduleInfo/paramsSeparator/slash";
+      
+      public static const MODULEINFO_PARAMSSEPARATOR_COLON:String = "#menu:moduleInfo/paramsSeparator/colon";
+      
       public static const MODULEINFO_COMPATIBLE_TURRETS:String = "#menu:moduleInfo/compatible/turrets";
       
       public static const MODULEINFO_COMPATIBLE_SHELLS:String = "#menu:moduleInfo/compatible/shells";
@@ -4707,7 +4713,7 @@ package
       
       public static const CRYSTALS_INFO_TAB_EARN_LEVEL_DESCRIPTIONCONTENT_LEVEL10AND11:String = "#menu:crystals/info/tab/earn/level/descriptionContent/level10And11";
       
-      public static const CRYSTALS_INFO_TAB_EARN_LEVEL_DESCRIPTIONCONTENT_LEVEL9:String = "#menu:crystals/info/tab/earn/level/descriptionContent/level9";
+      public static const CRYSTALS_INFO_TAB_EARN_LEVEL_DESCRIPTIONCONTENT_LEVEL9AND10:String = "#menu:crystals/info/tab/earn/level/descriptionContent/level9And10";
       
       public static const CRYSTALS_INFO_TAB_EARN_LEVEL_MOD_0:String = "#menu:crystals/info/tab/earn/level/mod/0";
       
@@ -4851,7 +4857,11 @@ package
       
       public static const CRYSTALS_INFO_TAB_GET_DESCRIPTION:String = "#menu:crystals/info/tab/get/description";
       
-      public static const CRYSTALS_INFO_TAB_GET_RANDOM:String = "#menu:crystals/info/tab/get/random";
+      public static const CRYSTALS_INFO_TAB_GET_DESCRIPTIONCONTENT_RANDOMBATTLES:String = "#menu:crystals/info/tab/get/descriptionContent/randomBattles";
+      
+      public static const CRYSTALS_INFO_TAB_GET_LEVELS:String = "#menu:crystals/info/tab/get/levels";
+      
+      public static const CRYSTALS_INFO_TAB_GET_VEHICLES:String = "#menu:crystals/info/tab/get/vehicles";
       
       public static const CRYSTALS_INFO_TAB_GET_CARD_CONDITION:String = "#menu:crystals/info/tab/get/card/condition";
       

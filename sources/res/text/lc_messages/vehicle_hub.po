@@ -599,6 +599,13 @@ msgstr ""
 "stabilization, with reduced dispersion from movement or turret/hull "
 "rotation. The effect is removed upon firing."
 
+msgid "characteristics/abilities/special/description/autoreloaderSurge"
+msgstr ""
+"The mechanism instantly reduces shell reload to a short fixed time. Each use"
+" consumes one charge per shell, and charges replenish over time—faster when "
+"the clip is full. A set number of charges is available at the start of "
+"battle."
+
 msgid "characteristics/abilities/special/description/auxiliaryRocketLauncher"
 msgstr ""
 "This vehicle is equipped with a rocket launcher mounted in the gun mantlet. "
@@ -894,6 +901,9 @@ msgstr "crew transfer without penalty"
 msgid "overview/benefits/premium/description/experience"
 msgstr "Combat Experience and Crew Experience"
 
+msgid "overview/benefits/premium/description/freeXpReserve"
+msgstr "can be earned for Currency Reserve"
+
 msgid "overview/benefits/premium/name/bonds"
 msgstr "Bonds"
 
@@ -906,6 +916,9 @@ msgstr "Free"
 msgid "overview/benefits/premium/name/experience"
 msgstr "More"
 
+msgid "overview/benefits/premium/name/freeXpReserve"
+msgstr "Free Experience"
+
 msgid "overview/benefits/special/name/bonds"
 msgstr "Earn bonds"
 
@@ -917,6 +930,9 @@ msgstr "Free transfer"
 
 msgid "overview/benefits/special/name/experience"
 msgstr "More experience"
+
+msgid "overview/benefits/special/name/freeXpReserve"
+msgstr "Free Experience"
 
 msgid "overview/benefits/special/name/repairKit"
 msgstr "Free Repair Kit"

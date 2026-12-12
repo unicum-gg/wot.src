@@ -6851,6 +6851,10 @@ package
       
       public static const VEHICLECRYSTAL_LIMITSTATUS_LIMITREACHED_DESCRIPTION:String = "#tooltips:vehicleCrystal/limitStatus/limitReached/description";
       
+      public static const VEHICLEFREEXPRESERVE_DESCRIPTION:String = "#tooltips:vehicleFreeXpReserve/description";
+      
+      public static const VEHICLEFREEXPRESERVE_LIMITREACHED:String = "#tooltips:vehicleFreeXpReserve/limitReached";
+      
       public static const ROLEEXP_STATUS_ROLEACTIONS_TITLE:String = "#tooltips:roleExp/status/roleActions/title";
       
       public static const ROLEEXP_STATUS_ROLEACTIONS_DISABLED:String = "#tooltips:roleExp/status/roleActions/disabled";
@@ -9239,17 +9243,17 @@ package
       
       public static const NOTRECRUITEDTANKMAN_BIRTHDAY16_CREW_3_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/birthday16_crew_3/howToGetInfo";
       
+      public static const NOTRECRUITEDTANKMAN_HO27_MEN_LABEL:String = "#tooltips:notrecruitedtankman/ho27_men/label";
+      
+      public static const NOTRECRUITEDTANKMAN_HO27_MEN_DESC:String = "#tooltips:notrecruitedtankman/ho27_men/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_HO27_MEN_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ho27_men/howToGetInfo";
+      
       public static const NOTRECRUITEDTANKMAN_MUSTACHED_ENGINEER_LABEL:String = "#tooltips:notrecruitedtankman/mustached_engineer/label";
       
       public static const NOTRECRUITEDTANKMAN_MUSTACHED_ENGINEER_DESC:String = "#tooltips:notrecruitedtankman/mustached_engineer/desc";
       
       public static const NOTRECRUITEDTANKMAN_MUSTACHED_ENGINEER_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/mustached_engineer/howToGetInfo";
-      
-      public static const NOTRECRUITEDTANKMAN_FR_SPARK_LABEL:String = "#tooltips:notrecruitedtankman/fr_spark/label";
-      
-      public static const NOTRECRUITEDTANKMAN_FR_SPARK_DESC:String = "#tooltips:notrecruitedtankman/fr_spark/desc";
-      
-      public static const NOTRECRUITEDTANKMAN_FR_SPARK_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/fr_spark/howToGetInfo";
       
       public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_5_LABEL:String = "#tooltips:notrecruitedtankman/tankmen_bp21_5/label";
       
@@ -9304,6 +9308,116 @@ package
       public static const NOTRECRUITEDTANKMAN_GIRLS_UND_PANZER_TSUCHIYA_DESC:String = "#tooltips:notrecruitedtankman/girls_und_panzer_tsuchiya/desc";
       
       public static const NOTRECRUITEDTANKMAN_GIRLS_UND_PANZER_TSUCHIYA_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/girls_und_panzer_tsuchiya/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_FR_SPARK_LABEL:String = "#tooltips:notrecruitedtankman/fr_spark/label";
+      
+      public static const NOTRECRUITEDTANKMAN_FR_SPARK_DESC:String = "#tooltips:notrecruitedtankman/fr_spark/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_FR_SPARK_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/fr_spark/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY24_GIRL_1_26_LABEL:String = "#tooltips:notrecruitedtankman/ny24_girl_1_26/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY24_GIRL_1_26_DESC:String = "#tooltips:notrecruitedtankman/ny24_girl_1_26/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY24_GIRL_1_26_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny24_girl_1_26/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY24_GIRL_2_26_LABEL:String = "#tooltips:notrecruitedtankman/ny24_girl_2_26/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY24_GIRL_2_26_DESC:String = "#tooltips:notrecruitedtankman/ny24_girl_2_26/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY24_GIRL_2_26_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny24_girl_2_26/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_10_LABEL:String = "#tooltips:notrecruitedtankman/tankmen_bp21_10/label";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_10_DESC:String = "#tooltips:notrecruitedtankman/tankmen_bp21_10/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_10_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/tankmen_bp21_10/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_11_LABEL:String = "#tooltips:notrecruitedtankman/tankmen_bp21_11/label";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_11_DESC:String = "#tooltips:notrecruitedtankman/tankmen_bp21_11/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_11_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/tankmen_bp21_11/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_12_LABEL:String = "#tooltips:notrecruitedtankman/tankmen_bp21_12/label";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_12_DESC:String = "#tooltips:notrecruitedtankman/tankmen_bp21_12/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_12_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/tankmen_bp21_12/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_13_LABEL:String = "#tooltips:notrecruitedtankman/tankmen_bp21_13/label";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_13_DESC:String = "#tooltips:notrecruitedtankman/tankmen_bp21_13/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_13_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/tankmen_bp21_13/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_14_LABEL:String = "#tooltips:notrecruitedtankman/tankmen_bp21_14/label";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_14_DESC:String = "#tooltips:notrecruitedtankman/tankmen_bp21_14/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_TANKMEN_BP21_14_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/tankmen_bp21_14/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27DEFAULTGIRL_EVENT:String = "#tooltips:notrecruitedtankman/ny27defaultGirl/event";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27DEFAULTGIRL_LABEL:String = "#tooltips:notrecruitedtankman/ny27defaultGirl/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27DEFAULTGIRL_DESC:String = "#tooltips:notrecruitedtankman/ny27defaultGirl/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27DEFAULTGIRL_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny27defaultGirl/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_1_LABEL:String = "#tooltips:notrecruitedtankman/ny27_girl_1/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_1_DESC:String = "#tooltips:notrecruitedtankman/ny27_girl_1/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_1_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny27_girl_1/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_2_LABEL:String = "#tooltips:notrecruitedtankman/ny27_girl_2/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_2_DESC:String = "#tooltips:notrecruitedtankman/ny27_girl_2/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_2_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny27_girl_2/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_3_LABEL:String = "#tooltips:notrecruitedtankman/ny27_girl_3/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_3_DESC:String = "#tooltips:notrecruitedtankman/ny27_girl_3/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_3_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny27_girl_3/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_4_LABEL:String = "#tooltips:notrecruitedtankman/ny27_girl_4/label";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_4_DESC:String = "#tooltips:notrecruitedtankman/ny27_girl_4/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_NY27_GIRL_4_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/ny27_girl_4/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_1_LABEL:String = "#tooltips:notrecruitedtankman/wdr26_1/label";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_1_DESC:String = "#tooltips:notrecruitedtankman/wdr26_1/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_1_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/wdr26_1/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_2_LABEL:String = "#tooltips:notrecruitedtankman/wdr26_2/label";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_2_DESC:String = "#tooltips:notrecruitedtankman/wdr26_2/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_2_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/wdr26_2/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_3_LABEL:String = "#tooltips:notrecruitedtankman/wdr26_3/label";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_3_DESC:String = "#tooltips:notrecruitedtankman/wdr26_3/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_3_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/wdr26_3/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_4_LABEL:String = "#tooltips:notrecruitedtankman/wdr26_4/label";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_4_DESC:String = "#tooltips:notrecruitedtankman/wdr26_4/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_4_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/wdr26_4/howToGetInfo";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_5_LABEL:String = "#tooltips:notrecruitedtankman/wdr26_5/label";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_5_DESC:String = "#tooltips:notrecruitedtankman/wdr26_5/desc";
+      
+      public static const NOTRECRUITEDTANKMAN_WDR26_5_HOWTOGETINFO:String = "#tooltips:notrecruitedtankman/wdr26_5/howToGetInfo";
       
       public static const ELEN_SUMMARY_RANK_ENUM:Array = [ELEN_SUMMARY_RANK_1,ELEN_SUMMARY_RANK_2,ELEN_SUMMARY_RANK_3,ELEN_SUMMARY_RANK_4,ELEN_SUMMARY_RANK_NORANK];
       

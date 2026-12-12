@@ -147,7 +147,7 @@
 						<template>vehicle_hub.characteristics.templates.upTo</template>
 					</param>
 					<param>
-						+123.0
+						+30%
 						<!--BW_String-->
 						<name>sightPointerViewRange</name>
 						<template>vehicle_hub.characteristics.templates.upTo</template>
@@ -830,13 +830,13 @@
 						<name>speedLimits</name>
 					</param>
 					<param>
-						-60%
+						-50%
 						<!--BW_String-->
 						<name>pillboxHorizontalRotationSpeed</name>
 						<template>vehicle_hub.characteristics.templates.upTo</template>
 					</param>
 					<param>
-						-40%
+						-30%
 						<!--BW_String-->
 						<name>pillboxVerticalRotationSpeed</name>
 						<template>vehicle_hub.characteristics.templates.upTo</template>
@@ -970,32 +970,32 @@
 						<name>combatThrottleCooldown</name>
 					</param>
 					<param>
-						20
+						25
 						<name>combatThrottleDuration</name>
 					</param>
 					<param>
-						+10%
+						+60%
 						<!--BW_String-->
 						<name>enginePower</name>
 					</param>
 					<param>
-						+10%
+						+75%
 						<!--BW_String-->
 						<name>chassisRotationSpeed</name>
 					</param>
 					<param>
-						+50%
+						+30%/+50%
 						<!--BW_String-->
 						<name>speedLimits</name>
 					</param>
 					<param>
-						-30%
+						-60%
 						<!--BW_String-->
 						<name>vehicleGunShotDispersionChassisMovement</name>
 						<kpiSign>negative</kpiSign>
 					</param>
 					<param>
-						-30%
+						-60%
 						<!--BW_String-->
 						<name>vehicleGunShotDispersionChassisRotation</name>
 						<kpiSign>negative</kpiSign>

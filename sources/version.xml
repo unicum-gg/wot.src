@@ -1,14 +1,14 @@
 <version.xml>
 	<appname>	#menu:login/version	</appname>
-	<version> v.2.4.1.0 #980 </version>
+	<version> v.2.4.2.1 #1014 </version>
 	<showLicense> 42 </showLicense>
 	<ingameHelpVersion>	1	</ingameHelpVersion>
 	<meta>
-		<client> 2644673 </client>
-		<overrides> 2644831 </overrides>
+		<client> 2672068 </client>
+		<overrides> 2672189 </overrides>
 		<localization> 1252854 RU </localization>
 		<realm> ASIA </realm>
-		<branch> v2.4.1 </branch>
+		<branch> v2.4.2 </branch>
 		<buildScriptsRevision> 0 </buildScriptsRevision>
 	</meta>
 </version.xml>
