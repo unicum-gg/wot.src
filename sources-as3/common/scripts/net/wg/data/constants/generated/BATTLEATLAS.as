@@ -1267,12 +1267,6 @@ package net.wg.data.constants.generated
       
       public static const RIBBONS_BERSERKER:String = "ribbonsBerserker";
       
-      public static const RIBBONS_BG_BLUE_LARGE:String = "ribbonsBgBlueLarge";
-      
-      public static const RIBBONS_BG_BLUE_MEDIUM:String = "ribbonsBgBlueMedium";
-      
-      public static const RIBBONS_BG_BLUE_SMALL:String = "ribbonsBgBlueSmall";
-      
       public static const RIBBONS_BG_GREEN_LARGE:String = "ribbonsBgGreenLarge";
       
       public static const RIBBONS_BG_GREEN_MEDIUM:String = "ribbonsBgGreenMedium";
@@ -2189,6 +2183,8 @@ package net.wg.data.constants.generated
       
       public static const FRANCE_F124_AMX_13_FL11:String = "france-F124_AMX_13FL11";
       
+      public static const FRANCE_F125_PANHARD_M6_PROTO:String = "france-F125_Panhard_M6_Proto";
+      
       public static const FRANCE_F127_AMX_ELC_901:String = "france-F127_AMX_ELC_901";
       
       public static const FRANCE_F128_SFAC_105:String = "france-F128_SFAC_105";
@@ -2505,8 +2501,6 @@ package net.wg.data.constants.generated
       
       public static const GERMANY_G121_GRILLE_15_L63:String = "germany-G121_Grille_15_L63";
       
-      public static const GERMANY_G121_GRILLE_15_L63_FR:String = "germany-G121_Grille_15_L63_FR";
-      
       public static const GERMANY_G122_VK6501_H:String = "germany-G122_VK6501H";
       
       public static const GERMANY_G124_PZ_KPFW_38_K:String = "germany-G124_Pz_Kpfw_38_K";
@@ -2623,7 +2617,11 @@ package net.wg.data.constants.generated
       
       public static const GERMANY_G18_JAGD_PANTHER:String = "germany-G18_JagdPanther";
       
+      public static const GERMANY_G190_TH_72:String = "germany-G190_TH_72";
+      
       public static const GERMANY_G191_STU_G_IIIF_CFE_A:String = "germany-G191_StuG_IIIF_CFE_A";
+      
+      public static const GERMANY_G192_E_10:String = "germany-G192_E_10";
       
       public static const GERMANY_G193_PZ_KPFW_55:String = "germany-G193_Pz_Kpfw_55";
       
@@ -2639,7 +2637,13 @@ package net.wg.data.constants.generated
       
       public static const GERMANY_G200_CHI_GO:String = "germany-G200_Chi_Go";
       
+      public static const GERMANY_G201_PANZERJAGER_I_MIT_7_5_CM:String = "germany-G201_Panzerjager_I_mit_7_5_cm";
+      
+      public static const GERMANY_G202_PZ_KPFW_T_34_747_R:String = "germany-G202_PzKpfw_T_34_747_r";
+      
       public static const GERMANY_G204_PZ_VI_TIGER_P_CFE_A:String = "germany-G204_PzVI_Tiger_P_CFE_A";
+      
+      public static const GERMANY_G205_JAGDPANZER_7_PFANNE:String = "germany-G205_Jagdpanzer_7_Pfanne";
       
       public static const GERMANY_G20_MARDER_II:String = "germany-G20_Marder_II";
       
@@ -3363,6 +3367,8 @@ package net.wg.data.constants.generated
       
       public static const UK_GB152_AT_FV230_BREAKER:String = "uk-GB152_AT_FV230_Breaker";
       
+      public static const UK_GB154_FV112_PUNCHER:String = "uk-GB154_FV112_Puncher";
+      
       public static const UK_GB155_PIKE:String = "uk-GB155_Pike";
       
       public static const UK_GB156_BLACK_PRINCE_II:String = "uk-GB156_Black_Prince_II";
@@ -3374,6 +3380,8 @@ package net.wg.data.constants.generated
       public static const UK_GB159_FV4602_VICTORIOUS:String = "uk-GB159_FV4602_Victorious";
       
       public static const UK_GB15_STUART_I:String = "uk-GB15_Stuart_I";
+      
+      public static const UK_GB160_A20:String = "uk-GB160_A20";
       
       public static const UK_GB17_GRANT_I:String = "uk-GB17_Grant_I";
       
@@ -3494,8 +3502,6 @@ package net.wg.data.constants.generated
       public static const UK_GB86_CENTURION_ACTION_X_7X7:String = "uk-GB86_Centurion_Action_X_7x7";
       
       public static const UK_GB86_CENTURION_ACTION_X_CFE_A:String = "uk-GB86_Centurion_Action_X_CFE_A";
-      
-      public static const UK_GB86_CENTURION_ACTION_X_FR:String = "uk-GB86_Centurion_Action_X_FR";
       
       public static const UK_GB87_CHIEFTAIN_T95_TURRET:String = "uk-GB87_Chieftain_T95_turret";
       
@@ -3777,6 +3783,8 @@ package net.wg.data.constants.generated
       
       public static const USA_A197_JEZEVEC:String = "usa-A197_Jezevec";
       
+      public static const USA_A198_CHRISTIE_M1921:String = "usa-A198_Christie_M1921";
+      
       public static const USA_A19_T2_LT:String = "usa-A19_T2_lt";
       
       public static const USA_A21_T14:String = "usa-A21_T14";
@@ -3864,8 +3872,6 @@ package net.wg.data.constants.generated
       public static const USA_A69_T110_E5_7X7:String = "usa-A69_T110E5_7x7";
       
       public static const USA_A69_T110_E5_CL:String = "usa-A69_T110E5_cl";
-      
-      public static const USA_A69_T110_E5_FR:String = "usa-A69_T110E5_FR";
       
       public static const USA_A71_T21:String = "usa-A71_T21";
       
@@ -4028,8 +4034,6 @@ package net.wg.data.constants.generated
       public static const USSR_R131_TANK_GAVALOV:String = "ussr-R131_Tank_Gavalov";
       
       public static const USSR_R132_VNII_100_LT:String = "ussr-R132_VNII_100LT";
-      
-      public static const USSR_R132_VNII_100_LT_FR:String = "ussr-R132_VNII_100LT_FR";
       
       public static const USSR_R133_KV_122:String = "ussr-R133_KV_122";
       
@@ -4197,6 +4201,8 @@ package net.wg.data.constants.generated
       
       public static const USSR_R219_OBJECT_265_T:String = "ussr-R219_Object_265T";
       
+      public static const USSR_R222_KV_90:String = "ussr-R222_KV_90";
+      
       public static const USSR_R225_SU_100I:String = "ussr-R225_SU_100i";
       
       public static const USSR_R228_KR_1:String = "ussr-R228_KR_1";
@@ -4226,6 +4232,8 @@ package net.wg.data.constants.generated
       public static const USSR_R23_T_43:String = "ussr-R23_T-43";
       
       public static const USSR_R23_T_43_MAPS_TRAINING_PLAYER_MT_2:String = "ussr-R23_T-43_MapsTraining_Player_MT_2";
+      
+      public static const USSR_R241_T_26_76:String = "ussr-R241_T_26_76";
       
       public static const USSR_R24_SU_76:String = "ussr-R24_SU-76";
       
@@ -4710,6 +4718,12 @@ package net.wg.data.constants.generated
       public static const BADGE_249:String = "badge_249";
       
       public static const BADGE_25:String = "badge_25";
+      
+      public static const BADGE_250:String = "badge_250";
+      
+      public static const BADGE_251:String = "badge_251";
+      
+      public static const BADGE_253:String = "badge_253";
       
       public static const BADGE_26:String = "badge_26";
       
@@ -5279,13 +5293,229 @@ package net.wg.data.constants.generated
       
       public static const LIGHTNING:String = "lightning";
       
-      public static const FORT_RUSH_LOADING_BG:String = "fort_rush_loading_bg";
+      public static const BIG_PRESENT:String = "big_present";
       
-      public static const FORT_RUSH_POINTS:String = "fort_rush_points";
+      public static const BIG_PRESENT_CARRY:String = "big_present_carry";
       
-      public static const FORT_RUSH_BASE_CAPTURE_HEAL:String = "fort_rush_base_capture_heal";
+      public static const HOMEBASE_1:String = "homebase_1";
       
-      public static const FORT_RUSH_POINTS_RIBBON:String = "fort_rush_points_ribbon";
+      public static const HOMEBASE_2:String = "homebase_2";
+      
+      public static const HOMEBASE_3:String = "homebase_3";
+      
+      public static const PRESENT:String = "present";
+      
+      public static const PRESENTBASE:String = "presentbase";
+      
+      public static const SNOWSTORM_DANGER:String = "snowstormDanger";
+      
+      public static const GRINCH_MINIMAP_B1:String = "grinch_minimap_b1";
+      
+      public static const GRINCH_MINIMAP_B2:String = "grinch_minimap_b2";
+      
+      public static const GRINCH_MINIMAP_B3:String = "grinch_minimap_b3";
+      
+      public static const GRINCH_MINIMAP_B4:String = "grinch_minimap_b4";
+      
+      public static const GRINCH_MINIMAP_B5:String = "grinch_minimap_b5";
+      
+      public static const GRINCH_MINIMAP_B6:String = "grinch_minimap_b6";
+      
+      public static const TEAM_0_A_BASE:String = "team_0_A_base";
+      
+      public static const TEAM_0_B_BASE:String = "team_0_B_base";
+      
+      public static const TEAM_0_C_BASE:String = "team_0_C_base";
+      
+      public static const TEAM_1_A_BASE:String = "team_1_A_base";
+      
+      public static const TEAM_1_B_BASE:String = "team_1_B_base";
+      
+      public static const TEAM_1_C_BASE:String = "team_1_C_base";
+      
+      public static const TEAM_2_A_BASE:String = "team_2_A_base";
+      
+      public static const TEAM_2_B_BASE:String = "team_2_B_base";
+      
+      public static const TEAM_2_C_BASE:String = "team_2_C_base";
+      
+      public static const TEAM_3_A_BASE:String = "team_3_A_base";
+      
+      public static const TEAM_3_B_BASE:String = "team_3_B_base";
+      
+      public static const TEAM_3_C_BASE:String = "team_3_C_base";
+      
+      public static const HEAVY_TANK_GRINCH_PLATOON_1_CYAN:String = "heavyTank_grinch_platoon_1_cyan";
+      
+      public static const HEAVY_TANK_GRINCH_PLATOON_1_DEAD_CYAN:String = "heavyTank_grinch_platoon_1_dead_cyan";
+      
+      public static const HEAVY_TANK_GRINCH_PLATOON_2_AMBER:String = "heavyTank_grinch_platoon_2_amber";
+      
+      public static const HEAVY_TANK_GRINCH_PLATOON_2_DEAD_AMBER:String = "heavyTank_grinch_platoon_2_dead_amber";
+      
+      public static const HEAVY_TANK_GRINCH_PLATOON_3_DEAD_MAGENTA:String = "heavyTank_grinch_platoon_3_dead_magenta";
+      
+      public static const HEAVY_TANK_GRINCH_PLATOON_3_MAGENTA:String = "heavyTank_grinch_platoon_3_magenta";
+      
+      public static const LASTLIT_GRINCH_PLATOON_1_CYAN:String = "lastlit_grinch_platoon_1_cyan";
+      
+      public static const LASTLIT_GRINCH_PLATOON_2_AMBER:String = "lastlit_grinch_platoon_2_amber";
+      
+      public static const LASTLIT_GRINCH_PLATOON_3_MAGENTA:String = "lastlit_grinch_platoon_3_magenta";
+      
+      public static const LIGHT_TANK_GRINCH_PLATOON_1_CYAN:String = "lightTank_grinch_platoon_1_cyan";
+      
+      public static const LIGHT_TANK_GRINCH_PLATOON_1_DEAD_CYAN:String = "lightTank_grinch_platoon_1_dead_cyan";
+      
+      public static const LIGHT_TANK_GRINCH_PLATOON_2_AMBER:String = "lightTank_grinch_platoon_2_amber";
+      
+      public static const LIGHT_TANK_GRINCH_PLATOON_2_DEAD_AMBER:String = "lightTank_grinch_platoon_2_dead_amber";
+      
+      public static const LIGHT_TANK_GRINCH_PLATOON_3_DEAD_MAGENTA:String = "lightTank_grinch_platoon_3_dead_magenta";
+      
+      public static const LIGHT_TANK_GRINCH_PLATOON_3_MAGENTA:String = "lightTank_grinch_platoon_3_magenta";
+      
+      public static const MEDIUM_TANK_GRINCH_PLATOON_1_CYAN:String = "mediumTank_grinch_platoon_1_cyan";
+      
+      public static const MEDIUM_TANK_GRINCH_PLATOON_1_DEAD_CYAN:String = "mediumTank_grinch_platoon_1_dead_cyan";
+      
+      public static const MEDIUM_TANK_GRINCH_PLATOON_2_AMBER:String = "mediumTank_grinch_platoon_2_amber";
+      
+      public static const MEDIUM_TANK_GRINCH_PLATOON_2_DEAD_AMBER:String = "mediumTank_grinch_platoon_2_dead_amber";
+      
+      public static const MEDIUM_TANK_GRINCH_PLATOON_3_DEAD_MAGENTA:String = "mediumTank_grinch_platoon_3_dead_magenta";
+      
+      public static const MEDIUM_TANK_GRINCH_PLATOON_3_MAGENTA:String = "mediumTank_grinch_platoon_3_magenta";
+      
+      public static const SPG_GRINCH_PLATOON_1_CYAN:String = "SPG_grinch_platoon_1_cyan";
+      
+      public static const SPG_GRINCH_PLATOON_1_DEAD_CYAN:String = "SPG_grinch_platoon_1_dead_cyan";
+      
+      public static const SPG_GRINCH_PLATOON_2_AMBER:String = "SPG_grinch_platoon_2_amber";
+      
+      public static const SPG_GRINCH_PLATOON_2_DEAD_AMBER:String = "SPG_grinch_platoon_2_dead_amber";
+      
+      public static const SPG_GRINCH_PLATOON_3_DEAD_MAGENTA:String = "SPG_grinch_platoon_3_dead_magenta";
+      
+      public static const SPG_GRINCH_PLATOON_3_MAGENTA:String = "SPG_grinch_platoon_3_magenta";
+      
+      public static const AT_SPG_TEAM_1_CYAN:String = "AT-SPG_team_1_cyan";
+      
+      public static const AT_SPG_TEAM_1_DEAD_CYAN:String = "AT-SPG_team_1_dead_cyan";
+      
+      public static const HEAVY_TANK_TEAM_1_CYAN:String = "heavyTank_team_1_cyan";
+      
+      public static const HEAVY_TANK_TEAM_1_DEAD_CYAN:String = "heavyTank_team_1_dead_cyan";
+      
+      public static const LIGHT_TANK_TEAM_1_CYAN:String = "lightTank_team_1_cyan";
+      
+      public static const LIGHT_TANK_TEAM_1_DEAD_CYAN:String = "lightTank_team_1_dead_cyan";
+      
+      public static const MEDIUM_TANK_TEAM_1_CYAN:String = "mediumTank_team_1_cyan";
+      
+      public static const MEDIUM_TANK_TEAM_1_DEAD_CYAN:String = "mediumTank_team_1_dead_cyan";
+      
+      public static const SPG_TEAM_1_CYAN:String = "SPG_team_1_cyan";
+      
+      public static const SPG_TEAM_1_DEAD_CYAN:String = "SPG_team_1_dead_cyan";
+      
+      public static const AT_SPG_TEAM_2_AMBER:String = "AT-SPG_team_2_amber";
+      
+      public static const AT_SPG_TEAM_2_DEAD_AMBER:String = "AT-SPG_team_2_dead_amber";
+      
+      public static const HEAVY_TANK_TEAM_2_AMBER:String = "heavyTank_team_2_amber";
+      
+      public static const HEAVY_TANK_TEAM_2_DEAD_AMBER:String = "heavyTank_team_2_dead_amber";
+      
+      public static const LIGHT_TANK_TEAM_2_AMBER:String = "lightTank_team_2_amber";
+      
+      public static const LIGHT_TANK_TEAM_2_DEAD_AMBER:String = "lightTank_team_2_dead_amber";
+      
+      public static const MEDIUM_TANK_TEAM_2_AMBER:String = "mediumTank_team_2_amber";
+      
+      public static const MEDIUM_TANK_TEAM_2_DEAD_AMBER:String = "mediumTank_team_2_dead_amber";
+      
+      public static const SPG_TEAM_2_AMBER:String = "SPG_team_2_amber";
+      
+      public static const SPG_TEAM_2_DEAD_AMBER:String = "SPG_team_2_dead_amber";
+      
+      public static const AT_SPG_TEAM_3_DEAD_MAGENTA:String = "AT-SPG_team_3_dead_magenta";
+      
+      public static const AT_SPG_TEAM_3_MAGENTA:String = "AT-SPG_team_3_magenta";
+      
+      public static const HEAVY_TANK_TEAM_3_DEAD_MAGENTA:String = "heavyTank_team_3_dead_magenta";
+      
+      public static const HEAVY_TANK_TEAM_3_MAGENTA:String = "heavyTank_team_3_magenta";
+      
+      public static const LIGHT_TANK_TEAM_3_DEAD_MAGENTA:String = "lightTank_team_3_dead_magenta";
+      
+      public static const LIGHT_TANK_TEAM_3_MAGENTA:String = "lightTank_team_3_magenta";
+      
+      public static const MEDIUM_TANK_TEAM_3_DEAD_MAGENTA:String = "mediumTank_team_3_dead_magenta";
+      
+      public static const MEDIUM_TANK_TEAM_3_MAGENTA:String = "mediumTank_team_3_magenta";
+      
+      public static const SPG_TEAM_3_DEAD_MAGENTA:String = "SPG_team_3_dead_magenta";
+      
+      public static const SPG_TEAM_3_MAGENTA:String = "SPG_team_3_magenta";
+      
+      public static const HEAVY_TANK_TEAM_4_DEAD_GREY:String = "heavyTank_team_4_dead_grey";
+      
+      public static const HEAVY_TANK_TEAM_4_GREY:String = "heavyTank_team_4_grey";
+      
+      public static const LIGHT_TANK_TEAM_4_DEAD_GREY:String = "lightTank_team_4_dead_grey";
+      
+      public static const LIGHT_TANK_TEAM_4_GREY:String = "lightTank_team_4_grey";
+      
+      public static const MEDIUM_TANK_TEAM_4_DEAD_GREY:String = "mediumTank_team_4_dead_grey";
+      
+      public static const MEDIUM_TANK_TEAM_4_GREY:String = "mediumTank_team_4_grey";
+      
+      public static const LASTLIT_TEAM_1_CYAN:String = "lastlit_team_1_cyan";
+      
+      public static const LASTLIT_TEAM_2_AMBER:String = "lastlit_team_2_amber";
+      
+      public static const LASTLIT_TEAM_3_MAGENTA:String = "lastlit_team_3_magenta";
+      
+      public static const LASTLIT_TEAM_4_GREY:String = "lastlit_team_4_grey";
+      
+      public static const RIBBONS_ABILITY_ASSIST_BLIZZARD:String = "ribbonsAbilityAssistBlizzard";
+      
+      public static const RIBBONS_ABILITY_ASSIST_BUFF:String = "ribbonsAbilityAssistBuff";
+      
+      public static const RIBBONS_ABILITY_ASSIST_FLARE:String = "ribbonsAbilityAssistFlare";
+      
+      public static const RIBBONS_ABILITY_ASSIST_SONAR:String = "ribbonsAbilityAssistSonar";
+      
+      public static const RIBBONS_BASE_DEFENDER_BONUS:String = "ribbonsBaseDefenderBonus";
+      
+      public static const RIBBONS_BLIZZARD_CAUSED_DAMAGE:String = "ribbonsBlizzardCausedDamage";
+      
+      public static const RIBBONS_DAMAGED_BY_BLIZZARD:String = "ribbonsDamagedByBlizzard";
+      
+      public static const RIBBONS_DAMAGED_BY_DART:String = "ribbonsDamagedByDart";
+      
+      public static const RIBBONS_DAMAGED_BY_SNOWSTORM:String = "ribbonsDamagedBySnowstorm";
+      
+      public static const RIBBONS_DART_DAMAGE_CAUSED:String = "ribbonsDartDamageCaused";
+      
+      public static const RIBBONS_MISSILE_DAMAGE_CAUSED:String = "ribbonsMissileDamageCaused";
+      
+      public static const RIBBONS_MISSILE_DAMAGE_RECEIVED:String = "ribbonsMissileDamageReceived";
+      
+      public static const RIBBONS_PRESENTS_DELIVERY:String = "ribbonsPresentsDelivery";
+      
+      public static const RIBBONS_RAGE:String = "ribbonsRage";
+      
+      public static const RIBBONS_SONAR_CAUSED_DAMAGE:String = "ribbonsSonarCausedDamage";
+      
+      public static const RIBBONS_TURRET_DEALT_DAMAGE:String = "ribbonsTurretDealtDamage";
+      
+      public static const RIBBONS_TURRET_DESTROYED:String = "ribbonsTurretDestroyed";
+      
+      public static const WHITE_ICON_TURRET_AT_SPG16X16:String = "whiteIconTurretAT-SPG16x16";
+      
+      public static const WHITE_ICON_TURRET_SPG16X16:String = "whiteIconTurretSPG16x16";
       
       public static const DAMAGE_LOG_ALPHA_16X16:String = "damageLog_alpha_16x16";
       

@@ -83,6 +83,7 @@
 			<special/>
 			<private/>
 			<disabledInRoaming/>
+			<regular_battles/>
 			<event_battles/>
 			<fallout/>
 			<epic_battles/>
@@ -134,6 +135,7 @@
 			<charger/>
 			<collectorVehicle/>
 			<earn_crystals/>
+			<freeXP_reserve/>
 			<lockOptionalDevices/>
 			<spawned/>
 			<role_HT_assault/>
