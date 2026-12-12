@@ -2697,7 +2697,7 @@
 				0.0
 				<!--BW_String-->
 			</weight>
-			<sex>male</sex>
+			<sex>female</sex>
 			<notInShop>true</notInShop>
 			<tags>passportReplacementForbidden commander gunner driver radioman loader hw25_Crew_CN hw25_Titi_CN_SpecialVoice</tags>
 			<roles>commander gunner driver radioman loader</roles>
@@ -2717,7 +2717,7 @@
 				0.0
 				<!--BW_String-->
 			</weight>
-			<sex>female</sex>
+			<sex>male</sex>
 			<notInShop>true</notInShop>
 			<tags>passportReplacementForbidden commander gunner driver radioman loader hw25_Crew_CN hw25_DaKun_CN_SpecialVoice</tags>
 			<roles>commander gunner driver radioman loader</roles>
@@ -8451,6 +8451,86 @@
 				<_3373>tankmen_bp21_4.png</_3373>
 			</icons>
 		</tankmen_bp21_4>
+		<girls_und_panzer_nakajima>
+			<groupID>390</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>female</sex>
+			<notInShop>true</notInShop>
+			<tags>commander nakajima_SpecialVoice leoponCrew passportReplacementForbidden</tags>
+			<roles>commander</roles>
+			<firstNames>
+				<_3375>#germany_crew:names/girls_und_panzer_nakajima_n</_3375>
+			</firstNames>
+			<lastNames>
+				<_3375>#germany_crew:names/girls_und_panzer_nakajima</_3375>
+			</lastNames>
+			<icons>
+				<_3375>girls_und_panzer_nakajima.png</_3375>
+			</icons>
+		</girls_und_panzer_nakajima>
+		<girls_und_panzer_hoshino>
+			<groupID>391</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>female</sex>
+			<notInShop>true</notInShop>
+			<tags>gunner leoponCrew passportReplacementForbidden</tags>
+			<roles>gunner</roles>
+			<firstNames>
+				<_3376>#germany_crew:names/girls_und_panzer_hoshino_n</_3376>
+			</firstNames>
+			<lastNames>
+				<_3376>#germany_crew:names/girls_und_panzer_hoshino</_3376>
+			</lastNames>
+			<icons>
+				<_3376>girls_und_panzer_hoshino.png</_3376>
+			</icons>
+		</girls_und_panzer_hoshino>
+		<girls_und_panzer_suzuki>
+			<groupID>392</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>female</sex>
+			<notInShop>true</notInShop>
+			<tags>loader leoponCrew passportReplacementForbidden</tags>
+			<roles>loader</roles>
+			<firstNames>
+				<_3377>#germany_crew:names/girls_und_panzer_suzuki_n</_3377>
+			</firstNames>
+			<lastNames>
+				<_3377>#germany_crew:names/girls_und_panzer_suzuki</_3377>
+			</lastNames>
+			<icons>
+				<_3377>girls_und_panzer_suzuki.png</_3377>
+			</icons>
+		</girls_und_panzer_suzuki>
+		<girls_und_panzer_tsuchiya>
+			<groupID>393</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>female</sex>
+			<notInShop>true</notInShop>
+			<tags>driver leoponCrew passportReplacementForbidden</tags>
+			<roles>driver</roles>
+			<firstNames>
+				<_3378>#germany_crew:names/girls_und_panzer_tsuchiya_n</_3378>
+			</firstNames>
+			<lastNames>
+				<_3378>#germany_crew:names/girls_und_panzer_tsuchiya</_3378>
+			</lastNames>
+			<icons>
+				<_3378>girls_und_panzer_tsuchiya.png</_3378>
+			</icons>
+		</girls_und_panzer_tsuchiya>
 		<birthday16_crew_1>
 			<groupID>382</groupID>
 			<weight>
@@ -8531,26 +8611,6 @@
 				<_3385>mustached_engineer.png</_3385>
 			</icons>
 		</mustached_engineer>
-		<fr_spark>
-			<groupID>389</groupID>
-			<weight>
-				0.0
-				<!--BW_String-->
-			</weight>
-			<sex>female</sex>
-			<notInShop>true</notInShop>
-			<tags>commander driver gunner loader radioman fr_spark_SpecialVoice passportReplacementForbidden</tags>
-			<roles>commander driver gunner loader radioman</roles>
-			<firstNames>
-				<_3374>#germany_crew:names/fr_spark_n</_3374>
-			</firstNames>
-			<lastNames>
-				<_3374>#germany_crew:names/fr_spark</_3374>
-			</lastNames>
-			<icons>
-				<_3374>fr_spark.png</_3374>
-			</icons>
-		</fr_spark>
 		<tankmen_bp21_5>
 			<groupID>394</groupID>
 			<weight>
@@ -8651,5 +8711,165 @@
 				<_3383>tankmen_bp21_9.png</_3383>
 			</icons>
 		</tankmen_bp21_9>
+		<fr_spark>
+			<groupID>389</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>female</sex>
+			<notInShop>true</notInShop>
+			<tags>commander driver gunner loader radioman fr_spark_SpecialVoice passportReplacementForbidden</tags>
+			<roles>commander driver gunner loader radioman</roles>
+			<firstNames>
+				<_3374>#germany_crew:names/fr_spark_n</_3374>
+			</firstNames>
+			<lastNames>
+				<_3374>#germany_crew:names/fr_spark</_3374>
+			</lastNames>
+			<icons>
+				<_3374>fr_spark.png</_3374>
+			</icons>
+		</fr_spark>
+		<ny24_girl_1_26>
+			<groupID>401</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>female</sex>
+			<notInShop>true</notInShop>
+			<tags>passportReplacementForbidden</tags>
+			<roles>commander radioman loader driver gunner</roles>
+			<firstNames>
+				<_3386>#germany_crew:names/ny24_girl_1_26n</_3386>
+			</firstNames>
+			<lastNames>
+				<_3386>#germany_crew:names/ny24_girl_1_26</_3386>
+			</lastNames>
+			<icons>
+				<_3386>ny24_girl_1_26.png</_3386>
+			</icons>
+		</ny24_girl_1_26>
+		<ny24_girl_2_26>
+			<groupID>402</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>female</sex>
+			<notInShop>true</notInShop>
+			<tags>passportReplacementForbidden</tags>
+			<roles>commander radioman loader driver gunner</roles>
+			<firstNames>
+				<_3387>#germany_crew:names/ny24_girl_2_26n</_3387>
+			</firstNames>
+			<lastNames>
+				<_3387>#germany_crew:names/ny24_girl_2_26</_3387>
+			</lastNames>
+			<icons>
+				<_3387>ny24_girl_2_26.png</_3387>
+			</icons>
+		</ny24_girl_2_26>
+		<tankmen_bp21_10>
+			<groupID>403</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>male</sex>
+			<notInShop>true</notInShop>
+			<tags>commander driver gunner loader radioman passportReplacementForbidden</tags>
+			<roles>commander radioman loader driver gunner</roles>
+			<firstNames>
+				<_3388>#germany_crew:names/tankmen_bp21_10_n</_3388>
+			</firstNames>
+			<lastNames>
+				<_3388>#germany_crew:names/tankmen_bp21_10</_3388>
+			</lastNames>
+			<icons>
+				<_3388>tankmen_bp21_10.png</_3388>
+			</icons>
+		</tankmen_bp21_10>
+		<tankmen_bp21_11>
+			<groupID>404</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>male</sex>
+			<notInShop>true</notInShop>
+			<tags>commander driver gunner loader radioman passportReplacementForbidden</tags>
+			<roles>commander radioman loader driver gunner</roles>
+			<firstNames>
+				<_3389>#germany_crew:names/tankmen_bp21_11_n</_3389>
+			</firstNames>
+			<lastNames>
+				<_3389>#germany_crew:names/tankmen_bp21_11</_3389>
+			</lastNames>
+			<icons>
+				<_3389>tankmen_bp21_11.png</_3389>
+			</icons>
+		</tankmen_bp21_11>
+		<tankmen_bp21_12>
+			<groupID>405</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>female</sex>
+			<notInShop>true</notInShop>
+			<tags>commander driver gunner loader radioman passportReplacementForbidden</tags>
+			<roles>commander radioman loader driver gunner</roles>
+			<firstNames>
+				<_3390>#germany_crew:names/tankmen_bp21_12_n</_3390>
+			</firstNames>
+			<lastNames>
+				<_3390>#germany_crew:names/tankmen_bp21_12</_3390>
+			</lastNames>
+			<icons>
+				<_3390>tankmen_bp21_12.png</_3390>
+			</icons>
+		</tankmen_bp21_12>
+		<tankmen_bp21_13>
+			<groupID>406</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>male</sex>
+			<notInShop>true</notInShop>
+			<tags>commander driver gunner loader radioman passportReplacementForbidden tankmen_bp21_13</tags>
+			<roles>commander radioman loader driver gunner</roles>
+			<firstNames>
+				<_3391>#germany_crew:names/tankmen_bp21_13_n</_3391>
+			</firstNames>
+			<lastNames>
+				<_3391>#germany_crew:names/tankmen_bp21_13</_3391>
+			</lastNames>
+			<icons>
+				<_3391>tankmen_bp21_13.png</_3391>
+			</icons>
+		</tankmen_bp21_13>
+		<tankmen_bp21_14>
+			<groupID>407</groupID>
+			<weight>
+				0.0
+				<!--BW_String-->
+			</weight>
+			<sex>male</sex>
+			<notInShop>true</notInShop>
+			<tags>commander driver gunner loader radioman passportReplacementForbidden tankmen_bp21_14</tags>
+			<roles>commander radioman loader driver gunner</roles>
+			<firstNames>
+				<_3392>#germany_crew:names/tankmen_bp21_14_n</_3392>
+			</firstNames>
+			<lastNames>
+				<_3392>#germany_crew:names/tankmen_bp21_14</_3392>
+			</lastNames>
+			<icons>
+				<_3392>tankmen_bp21_14.png</_3392>
+			</icons>
+		</tankmen_bp21_14>
 	</premiumGroups>
 </root>

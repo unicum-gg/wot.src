@@ -151,15 +151,6 @@ msgstr "Выдаётся игрокам за их неоценимый вкла�
 msgid "15YearsOfService_descr"
 msgstr "Вы в игре с %(regDate)s"
 
-msgid "BPReserveAchievement_3"
-msgstr "Резервное достижение БП 3"
-
-msgid "BPReserveAchievement_3_condition"
-msgstr "• Выдавалась за прохождение прогрессии."
-
-msgid "BPReserveAchievement_3_descr"
-msgstr "За определённые успехи в игре."
-
 msgid "BPReserveAchievement_4"
 msgstr "Резервное достижение БП 4"
 
@@ -459,6 +450,16 @@ msgstr "• Выдавалась за прохождение прогресси�
 
 msgid "BattlePassCommonPr_21extra_1_descr"
 msgstr "За определённые успехи в рамках главы Боевого пропуска «DOOM»."
+
+msgid "BattlePassCommonPr_21extra_2"
+msgstr "Пророчество исполнено"
+
+msgid "BattlePassCommonPr_21extra_2_condition"
+msgstr "• Выдавалась за прохождение прогрессии."
+
+msgid "BattlePassCommonPr_21extra_2_descr"
+msgstr ""
+"За определённые успехи в рамках Боевого пропуска «Дюна: Часть третья»."
 
 msgid "BattlePassCommonPr_2_condition"
 msgstr "• Основная часть прогрессии состоит из 45 этапов."
@@ -3128,7 +3129,7 @@ msgid "hw2025Medal_descr"
 msgstr "Дешифровать все записи в событии «Вавилон: Запретная зона»."
 
 msgid "hw2026Medal_1"
-msgstr "Засекречено"
+msgstr "Мы тебя не оставим"
 
 msgid "hw2026Medal_1_condition"
 msgstr ""
@@ -3136,10 +3137,12 @@ msgstr ""
 "специального игрового события в 2026 году."
 
 msgid "hw2026Medal_1_descr"
-msgstr "Расшифруйте все записи события Вавилон: Тёмная башня."
+msgstr ""
+"Расшифровать все записи в событии «Вавилон: Тёмная башня». Вы отказались "
+"оставить Алекс!"
 
 msgid "hw2026Medal_2"
-msgstr "Засекречено"
+msgstr "Дочь мириума"
 
 msgid "hw2026Medal_2_condition"
 msgstr ""
@@ -3147,7 +3150,9 @@ msgstr ""
 "специального игрового события в 2026 году."
 
 msgid "hw2026Medal_2_descr"
-msgstr "Расшифруйте все записи события Вавилон: Тёмная башня."
+msgstr ""
+"Расшифровать все записи в событии «Вавилон: Тёмная башня». Вы отпустили "
+"Алекс в мириум!"
 
 msgid "hw2026Medal_3"
 msgstr "Коллекционер Аномалий"
