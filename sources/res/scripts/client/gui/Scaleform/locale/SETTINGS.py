@@ -280,6 +280,7 @@ class SETTINGS(object):
     SOUNDS_AMBIENT = '#settings:sounds/ambient'
     SOUND_PLAYERS_NOTIFICATIONS = '#settings:sound/players_notifications'
     SOUND_VIVOX_MIC_SENSITIVITY = '#settings:sound/vivox/mic_sensitivity'
+    SOUND_VOIP_ECHO_SUPPRESSION = '#settings:sound/voip/echo_suppression'
     SOUND_VIVOX_MASTER_VOLUME = '#settings:sound/vivox/master_volume'
     SOUND_VIVOX_FADE_VOLUME = '#settings:sound/vivox/fade_volume'
     SOUND_VIVOX_VIVOX_TEST = '#settings:sound/vivox/vivox_test'
@@ -784,6 +785,10 @@ class SETTINGS(object):
     GAME_ENABLEBATTLECONTEXTHINTS_LABEL = '#settings:game/enableBattleContextHints/label'
     GAME_ENABLEBATTLECONTEXTHINTS_CHECKBOX = '#settings:game/enableBattleContextHints/checkbox'
     GAME_RESETBATTLECONTEXTHINTS_BUTTON = '#settings:game/resetBattleContextHints/button'
+    GAME_VEHICLEDIFFICULTY_LABEL = '#settings:game/vehicleDifficulty/label'
+    GAME_SHOWVEHICLEDIFFICULTYINHANGAR_CHECKBOX = '#settings:game/showVehicleDifficultyInHangar/checkbox'
+    GAME_SHOWVEHICLEDIFFICULTYINTECHTREE_CHECKBOX = '#settings:game/showVehicleDifficultyInTechTree/checkbox'
+    GAME_SHOWVEHICLEDIFFICULTYINRESEARCH_CHECKBOX = '#settings:game/showVehicleDifficultyInResearch/checkbox'
     SOUNDS_ACOUSTICTYPE_ENUM = (
      SOUNDS_ACOUSTICTYPE_ACOUSTICS20,
      SOUNDS_ACOUSTICTYPE_ACOUSTICS51,

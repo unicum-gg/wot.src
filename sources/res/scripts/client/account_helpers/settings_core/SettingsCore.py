@@ -193,6 +193,15 @@ class SettingsCore(ISettingsCore):
           GAME.ENABLE_BATTLE_CONTEXT_HINTS,
           options.StorageAccountSetting(GAME.ENABLE_BATTLE_CONTEXT_HINTS, storage=EXTENDED_GAME_2_SETTINGS_STORAGE)),
          (
+          GAME.SHOW_VEHICLE_DIFFICULTY_IN_HANGAR,
+          options.StorageAccountSetting(GAME.SHOW_VEHICLE_DIFFICULTY_IN_HANGAR, storage=EXTENDED_GAME_2_SETTINGS_STORAGE)),
+         (
+          GAME.SHOW_VEHICLE_DIFFICULTY_IN_TECH_TREE,
+          options.StorageAccountSetting(GAME.SHOW_VEHICLE_DIFFICULTY_IN_TECH_TREE, storage=EXTENDED_GAME_2_SETTINGS_STORAGE)),
+         (
+          GAME.SHOW_VEHICLE_DIFFICULTY_IN_RESEARCH,
+          options.StorageAccountSetting(GAME.SHOW_VEHICLE_DIFFICULTY_IN_RESEARCH, storage=EXTENDED_GAME_2_SETTINGS_STORAGE)),
+         (
           GAME.ENABLE_THERMAL_VISION_EFFECT,
           options.StorageAccountSetting(GAME.ENABLE_THERMAL_VISION_EFFECT, storage=EXTENDED_GAME_2_SETTINGS_STORAGE)),
          (
@@ -429,6 +438,8 @@ class SettingsCore(ISettingsCore):
           SOUND.VOIP_MASTER_FADE, options.SoundSetting('masterFadeVivox')),
          (
           SOUND.VOIP_ENABLE, options.VOIPSetting(True)),
+         (
+          SOUND.VOIP_ECHO_SUPPRESSION, options.VOIPEchoSuppressionSetting()),
          (
           SOUND.VOIP_ENABLE_CHANNEL, options.VOIPChannelSetting()),
          (
