@@ -177,8 +177,8 @@ msgstr "地图特点"
 
 msgid "detailsHelp/devMaps/markers/description"
 msgstr ""
-"随机事件的位置会在地图和小地图上\n"
-"分别用烟雾和标记标出。"
+"随机事件的位置会在地图和小地图上分别用\n"
+"烟雾和标记标出。"
 
 msgid "detailsHelp/devMaps/title"
 msgstr "带有随机事件的地图"
@@ -304,7 +304,7 @@ msgid "detailsHelp/mechanics/combatThrottle/page1/description"
 msgstr "激活档位，可暂时提高发动机功率、速度和操控性，同时保持可靠的火炮手感。这使其能够实现灵活机动的玩法，且不影响作战效能。"
 
 msgid "detailsHelp/mechanics/combatThrottle/page1/title"
-msgstr "战斗档位"
+msgstr "战斗挡位"
 
 msgid "detailsHelp/mechanics/concentrationMode/page1/description"
 msgstr ""
