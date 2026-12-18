@@ -1,6 +1,6 @@
 # WOT.CT.PRODUCTION
 
-Decompiled World of Tanks sources for `WOT.CT.PRODUCTION`, currently 2.4.2.5518.
+Decompiled World of Tanks sources for `WOT.CT.PRODUCTION`, currently 2.4.3.5560.
 
 Rebuilt daily from Wargaming's update CDN by the generator on
 [`main`](../../tree/main), with no game client installed. Every file here is

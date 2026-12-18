@@ -320,11 +320,6 @@
 						<name>Is Const</name>
 						<type>BoolT</type>
 					</param>
-					<param>
-						false
-						<name>Is Global</name>
-						<type>BoolT</type>
-					</param>
 				</params>
 				<slots>
 					<slot>
@@ -357,11 +352,6 @@
 						<name>Is Const</name>
 						<type>BoolT</type>
 					</param>
-					<param>
-						false
-						<name>Is Global</name>
-						<type>BoolT</type>
-					</param>
 				</params>
 				<slots>
 					<slot>
@@ -392,11 +382,6 @@
 					<param>
 						false
 						<name>Is Const</name>
-						<type>BoolT</type>
-					</param>
-					<param>
-						false
-						<name>Is Global</name>
 						<type>BoolT</type>
 					</param>
 					<param>
@@ -621,11 +606,6 @@
 						<type>BoolT</type>
 					</param>
 					<param>
-						false
-						<name>Is Global</name>
-						<type>BoolT</type>
-					</param>
-					<param>
 						0.000000
 						<name>Initial Value</name>
 						<type>FloatT</type>
@@ -660,11 +640,6 @@
 					<param>
 						false
 						<name>Is Const</name>
-						<type>BoolT</type>
-					</param>
-					<param>
-						false
-						<name>Is Global</name>
 						<type>BoolT</type>
 					</param>
 					<param>
@@ -705,11 +680,6 @@
 						<type>BoolT</type>
 					</param>
 					<param>
-						false
-						<name>Is Global</name>
-						<type>BoolT</type>
-					</param>
-					<param>
 						0.000000
 						<name>Initial Value</name>
 						<type>FloatT</type>
@@ -732,7 +702,6 @@
 						<type>EArenaPeriodT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -923,7 +892,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -936,7 +904,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -949,7 +916,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -962,7 +928,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -975,7 +940,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -988,7 +952,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -1001,19 +964,14 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_11</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>OnPlayerVehicleDiscreteShoot</class>
 				<id>OnPlayerVehicleDiscreteShoot_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>ArrayLength</class>
@@ -1025,12 +983,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareIntegers</class>
 				<id>CompareIntegers_5</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -1041,7 +997,6 @@
 			<block>
 				<class>GetVehicles</class>
 				<id>GetVehicles_2</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>team</name>
@@ -1067,19 +1022,14 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_13</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_14</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -1092,55 +1042,38 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>IsVehicleValid</class>
 				<id>IsVehicleValid_4</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>IsPlayerVehicle</class>
 				<id>IsPlayerVehicle_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GameTime</class>
 				<id>GameTime_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>OnAnyVehicleDamaged</class>
 				<id>OnAnyVehicleDamaged_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_15</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_16</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>IsVehicleValid</class>
 				<id>IsVehicleValid_5</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>IsPlayerVehicle</class>
 				<id>IsPlayerVehicle_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -1153,48 +1086,114 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
-				<class>PlayVoiceover</class>
-				<id>PlayVoiceover_58</id>
-				<params/>
+				<class>Macro</class>
+				<id>Macro_78</id>
+				<params>
+					<param>
+						PlayMinorVO
+						<name>Macro Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
 				<slots>
 					<slot>
-						<name>voiceover</name>
+						<name>voicover</name>
 						<const>\vo_ob_char01_m01_stg00_01\</const>
 					</slot>
 				</slots>
 			</block>
 			<block>
-				<class>PlayVoiceover</class>
-				<id>PlayVoiceover_59</id>
-				<params/>
+				<class>Macro</class>
+				<id>Macro_79</id>
+				<params>
+					<param>
+						PlayMinorVO
+						<name>Macro Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
 				<slots>
 					<slot>
-						<name>voiceover</name>
+						<name>voicover</name>
 						<const>\vo_ob_char01_m01_stg00_02\</const>
 					</slot>
 				</slots>
 			</block>
 			<block>
-				<class>PlayVoiceover</class>
-				<id>PlayVoiceover_60</id>
-				<params/>
+				<class>GetVariable</class>
+				<id>GetVariable_89</id>
+				<buddy>Variable_18</buddy>
+				<params>
+					<param>
+						VehicleT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>IsVehicleValid</class>
+				<id>IsVehicleValid_10</id>
+			</block>
+			<block>
+				<class>Macro</class>
+				<id>Macro_80</id>
+				<params>
+					<param>
+						PlayMinorVO
+						<name>Macro Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
 				<slots>
 					<slot>
-						<name>voiceover</name>
+						<name>voicover</name>
 						<const>\vo_ob_char01_m01_stg00_03\</const>
 					</slot>
 				</slots>
 			</block>
 			<block>
-				<class>PlayVoiceover</class>
-				<id>PlayVoiceover_61</id>
-				<params/>
+				<class>And</class>
+				<id>And_5</id>
+				<params>
+					<param>
+						2
+						<name>Input Count</name>
+						<type>IntT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>GetVariable</class>
+				<id>GetVariable_90</id>
+				<buddy>Variable_19</buddy>
+				<params>
+					<param>
+						VehicleT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>IsVehicleValid</class>
+				<id>IsVehicleValid_11</id>
+			</block>
+			<block>
+				<class>Macro</class>
+				<id>Macro_81</id>
+				<params>
+					<param>
+						PlayMinorVO
+						<name>Macro Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
 				<slots>
 					<slot>
-						<name>voiceover</name>
+						<name>voicover</name>
 						<const>\vo_ob_char01_m01_stg00_04\</const>
 					</slot>
 				</slots>
@@ -1226,7 +1225,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>ArenaPeriodStartEvent</class>
@@ -1238,12 +1236,14 @@
 						<type>EArenaPeriodT</type>
 					</param>
 				</params>
-				<slots/>
+			</block>
+			<block>
+				<class>If</class>
+				<id>If_28</id>
 			</block>
 			<block>
 				<class>Repeat</class>
 				<id>Repeat_4</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>interval</name>
@@ -1254,14 +1254,10 @@
 			<block>
 				<class>If</class>
 				<id>If_12</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_15</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -1273,19 +1269,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
-			</block>
-			<block>
-				<class>Sequence</class>
-				<id>Sequence_21</id>
-				<params>
-					<param>
-						2
-						<name>Output Count</name>
-						<type>IntT</type>
-					</param>
-				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -1309,12 +1292,29 @@
 				</slots>
 			</block>
 			<block>
-				<class>PlayVoiceover</class>
-				<id>PlayVoiceover_62</id>
-				<params/>
+				<class>Sequence</class>
+				<id>Sequence_21</id>
+				<params>
+					<param>
+						2
+						<name>Output Count</name>
+						<type>IntT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>Macro</class>
+				<id>Macro_82</id>
+				<params>
+					<param>
+						PlayMinorVO
+						<name>Macro Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
 				<slots>
 					<slot>
-						<name>voiceover</name>
+						<name>voicover</name>
 						<const>\vo_ob_char01_m01_stg00_05\</const>
 					</slot>
 				</slots>
@@ -1329,26 +1329,33 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
-				<class>GetVariable</class>
-				<id>GetVariable_79</id>
-				<buddy>Variable_22</buddy>
+				<class>Macro</class>
+				<id>Macro_83</id>
 				<params>
 					<param>
-						BoolT
-						<name>Variable Type</name>
-						<type>TypeT</type>
+						PlayMinorVO
+						<name>Macro Name</name>
+						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
+				<slots>
+					<slot>
+						<name>voicover</name>
+						<const>\vo_ob_char02_m01_stg00_01\</const>
+					</slot>
+				</slots>
 			</block>
 			<block>
-				<class>Not</class>
-				<id>Not_1</id>
-				<params/>
-				<slots/>
+				<class>CompareIntegers</class>
+				<id>CompareIntegers_2</id>
+				<slots>
+					<slot>
+						<name>b</name>
+						<const>\20000\</const>
+					</slot>
+				</slots>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -1361,7 +1368,20 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
+			</block>
+			<block>
+				<class>FlowGate</class>
+				<id>FlowGate_16</id>
+				<slots>
+					<slot>
+						<name>openAtStart</name>
+						<const>\false\</const>
+					</slot>
+				</slots>
+			</block>
+			<block>
+				<class>GameTime</class>
+				<id>GameTime_1</id>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -1374,33 +1394,80 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
-				<class>GetVehicleTransform</class>
-				<id>GetVehicleTransform_2</id>
-				<params/>
-				<slots/>
-			</block>
-			<block>
-				<class>PlayVoiceover</class>
-				<id>PlayVoiceover_63</id>
-				<params/>
+				<class>Macro</class>
+				<id>Macro_84</id>
+				<params>
+					<param>
+						PlayMinorVO
+						<name>Macro Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
 				<slots>
 					<slot>
-						<name>voiceover</name>
-						<const>\vo_ob_char02_m01_stg00_01\</const>
+						<name>voicover</name>
+						<const>\vo_ob_char02_m01_stg00_02\</const>
 					</slot>
 				</slots>
 			</block>
 			<block>
-				<class>CompareIntegers</class>
-				<id>CompareIntegers_2</id>
-				<params/>
+				<class>GetVehicleTransform</class>
+				<id>GetVehicleTransform_2</id>
+			</block>
+			<block>
+				<class>SubtractInteger</class>
+				<id>SubtractInteger_1</id>
+			</block>
+			<block>
+				<class>Sequence</class>
+				<id>Sequence_22</id>
+				<params>
+					<param>
+						3
+						<name>Output Count</name>
+						<type>IntT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>Timer</class>
+				<id>Timer_2</id>
+				<params>
+					<param>
+						1
+						<name>Timer Count</name>
+						<type>IntT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>GetVariable</class>
+				<id>GetVariable_82</id>
+				<buddy>Variable_23</buddy>
+				<params>
+					<param>
+						IntT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>Macro</class>
+				<id>Macro_85</id>
+				<params>
+					<param>
+						PlayMinorVO
+						<name>Macro Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
 				<slots>
 					<slot>
-						<name>b</name>
-						<const>\20000\</const>
+						<name>voicover</name>
+						<const>\vo_ob_char02_m01_stg00_03\</const>
 					</slot>
 				</slots>
 			</block>
@@ -1415,35 +1482,27 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
-				<class>FlowGate</class>
-				<id>FlowGate_16</id>
-				<params/>
+				<class>And</class>
+				<id>And_2</id>
+				<params>
+					<param>
+						5
+						<name>Input Count</name>
+						<type>IntT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>CompareIntegers</class>
+				<id>CompareIntegers_4</id>
 				<slots>
 					<slot>
-						<name>openAtStart</name>
-						<const>\false\</const>
+						<name>b</name>
+						<const>\10000\</const>
 					</slot>
 				</slots>
-			</block>
-			<block>
-				<class>PlayVoiceover</class>
-				<id>PlayVoiceover_64</id>
-				<params/>
-				<slots>
-					<slot>
-						<name>voiceover</name>
-						<const>\vo_ob_char02_m01_stg00_02\</const>
-					</slot>
-				</slots>
-			</block>
-			<block>
-				<class>GameTime</class>
-				<id>GameTime_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -1456,95 +1515,14 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVehicleTransform</class>
 				<id>GetVehicleTransform_5</id>
-				<params/>
-				<slots/>
-			</block>
-			<block>
-				<class>SubtractInteger</class>
-				<id>SubtractInteger_1</id>
-				<params/>
-				<slots/>
-			</block>
-			<block>
-				<class>Sequence</class>
-				<id>Sequence_22</id>
-				<params>
-					<param>
-						3
-						<name>Output Count</name>
-						<type>IntT</type>
-					</param>
-				</params>
-				<slots/>
-			</block>
-			<block>
-				<class>Timer</class>
-				<id>Timer_2</id>
-				<params>
-					<param>
-						1
-						<name>Timer Count</name>
-						<type>IntT</type>
-					</param>
-				</params>
-				<slots/>
-			</block>
-			<block>
-				<class>GetVariable</class>
-				<id>GetVariable_82</id>
-				<buddy>Variable_23</buddy>
-				<params>
-					<param>
-						IntT
-						<name>Variable Type</name>
-						<type>TypeT</type>
-					</param>
-				</params>
-				<slots/>
-			</block>
-			<block>
-				<class>PlayVoiceover</class>
-				<id>PlayVoiceover_65</id>
-				<params/>
-				<slots>
-					<slot>
-						<name>voiceover</name>
-						<const>\vo_ob_char02_m01_stg00_03\</const>
-					</slot>
-				</slots>
-			</block>
-			<block>
-				<class>And</class>
-				<id>And_2</id>
-				<params>
-					<param>
-						6
-						<name>Input Count</name>
-						<type>IntT</type>
-					</param>
-				</params>
-				<slots/>
-			</block>
-			<block>
-				<class>CompareIntegers</class>
-				<id>CompareIntegers_4</id>
-				<params/>
-				<slots>
-					<slot>
-						<name>b</name>
-						<const>\10000\</const>
-					</slot>
-				</slots>
 			</block>
 			<block>
 				<class>RandomFloat</class>
 				<id>RandomFloat_1</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>a</name>
@@ -1559,16 +1537,20 @@
 			<block>
 				<class>GameTime</class>
 				<id>GameTime_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
-				<class>PlayVoiceover</class>
-				<id>PlayVoiceover_66</id>
-				<params/>
+				<class>Macro</class>
+				<id>Macro_86</id>
+				<params>
+					<param>
+						PlayMinorVO
+						<name>Macro Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
 				<slots>
 					<slot>
-						<name>voiceover</name>
+						<name>voicover</name>
 						<const>\vo_ob_char02_m01_stg00_04\</const>
 					</slot>
 				</slots>
@@ -1576,8 +1558,6 @@
 			<block>
 				<class>SubtractInteger</class>
 				<id>SubtractInteger_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -1590,15 +1570,20 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
-				<class>PlayVoiceover</class>
-				<id>PlayVoiceover_67</id>
-				<params/>
+				<class>Macro</class>
+				<id>Macro_87</id>
+				<params>
+					<param>
+						PlayMinorVO
+						<name>Macro Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
 				<slots>
 					<slot>
-						<name>voiceover</name>
+						<name>voicover</name>
 						<const>\vo_ob_char02_m01_stg00_05\</const>
 					</slot>
 				</slots>
@@ -1614,7 +1599,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -1627,7 +1611,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>SubtractVector</class>
@@ -1639,18 +1622,14 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVehicleTransform</class>
 				<id>GetVehicleTransform_6</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareFloats</class>
 				<id>CompareFloats_2</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -1668,7 +1647,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -1681,13 +1659,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVehicleTransform</class>
 				<id>GetVehicleTransform_7</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>VectorLength</class>
@@ -1699,7 +1674,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -1712,7 +1686,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>SubtractVector</class>
@@ -1724,12 +1697,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareFloats</class>
 				<id>CompareFloats_5</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -1748,12 +1719,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>LogicGate</class>
 				<id>LogicGate_4</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>valueAtStart</name>
@@ -1788,7 +1757,6 @@
 						<type>EArenaPeriodT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -1801,7 +1769,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>IterateArray</class>
@@ -1830,13 +1797,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVehicleLabel</class>
 				<id>GetVehicleLabel_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -1849,7 +1813,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>IndexOf</class>
@@ -1880,7 +1843,6 @@
 			<block>
 				<class>GetVehicles</class>
 				<id>GetVehicles_1</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>team</name>
@@ -1912,8 +1874,6 @@
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -1942,7 +1902,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -1955,7 +1914,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -1977,8 +1935,6 @@
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_11</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -2024,7 +1980,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -2105,7 +2060,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -2118,7 +2072,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -2131,7 +2084,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -2144,7 +2096,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Timer</class>
@@ -2166,8 +2117,6 @@
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_14</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -2197,12 +2146,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_3</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -2230,7 +2177,6 @@
 			<block>
 				<class>If</class>
 				<id>If_4</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>value</name>
@@ -2241,8 +2187,6 @@
 			<block>
 				<class>OnPlayerMoveVehicle</class>
 				<id>OnPlayerMoveVehicle_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>ShowHint</class>
@@ -2270,12 +2214,10 @@
 						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>PlayGlobalSound</class>
 				<id>PlayGlobalSound_1</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>soundToPlay</name>
@@ -2286,8 +2228,6 @@
 			<block>
 				<class>If</class>
 				<id>If_19</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>IntVariableAdd</class>
@@ -2310,8 +2250,6 @@
 			<block>
 				<class>If</class>
 				<id>If_20</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>ArrayVariableAdd</class>
@@ -2334,13 +2272,10 @@
 			<block>
 				<class>OnPlayerVehicleDetectEnemy</class>
 				<id>OnPlayerVehicleDetectEnemy_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>PlayGlobalSound</class>
 				<id>PlayGlobalSound_2</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>soundToPlay</name>
@@ -2351,8 +2286,6 @@
 			<block>
 				<class>If</class>
 				<id>If_21</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>ArrayVariableFind</class>
@@ -2375,7 +2308,6 @@
 			<block>
 				<class>CompareIntegers</class>
 				<id>CompareIntegers_6</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -2386,13 +2318,10 @@
 			<block>
 				<class>GetVehicleId</class>
 				<id>GetVehicleId_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareIntegers</class>
 				<id>CompareIntegers_7</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -2403,7 +2332,6 @@
 			<block>
 				<class>CompareIntegers</class>
 				<id>CompareIntegers_10</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -2431,8 +2359,6 @@
 			<block>
 				<class>GetVehicleLabel</class>
 				<id>GetVehicleLabel_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -2445,18 +2371,14 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_22</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>PlayGlobalSound</class>
 				<id>PlayGlobalSound_3</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>soundToPlay</name>
@@ -2467,8 +2389,6 @@
 			<block>
 				<class>If</class>
 				<id>If_23</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>IntVariableSubtract</class>
@@ -2491,25 +2411,18 @@
 			<block>
 				<class>If</class>
 				<id>If_24</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>OnAnyVehicleDestroyed</class>
 				<id>OnAnyVehicleDestroyed_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>IsVehicleValid</class>
 				<id>IsVehicleValid_6</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareIntegers</class>
 				<id>CompareIntegers_8</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -2520,13 +2433,10 @@
 			<block>
 				<class>GetVehicleTeam</class>
 				<id>GetVehicleTeam_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareIntegers</class>
 				<id>CompareIntegers_9</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -2545,7 +2455,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -2567,7 +2476,6 @@
 			<block>
 				<class>PlayGlobalSound</class>
 				<id>PlayGlobalSound_4</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>soundToPlay</name>
@@ -2578,7 +2486,6 @@
 			<block>
 				<class>ShowWinMessage</class>
 				<id>ShowWinMessage_1</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>team</name>
@@ -2601,7 +2508,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -2624,7 +2530,6 @@
 			<block>
 				<class>Repeat</class>
 				<id>Repeat_1</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>interval</name>
@@ -2642,19 +2547,14 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Get Player Vehicle</class>
 				<id>Get Player Vehicle_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVehicleTransform</class>
 				<id>GetVehicleTransform_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -2667,7 +2567,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -2680,13 +2579,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>VectorLength</class>
@@ -2698,13 +2594,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>HideHint</class>
 				<id>HideHint_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SubtractVector</class>
@@ -2716,7 +2609,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>AddFloat</class>
@@ -2728,7 +2620,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -2741,13 +2632,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Get Player Vehicle</class>
 				<id>Get Player Vehicle_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SelectHint</class>
@@ -2759,13 +2647,10 @@
 						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVehicleTransform</class>
 				<id>GetVehicleTransform_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -2778,13 +2663,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareFloats</class>
 				<id>CompareFloats_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -2797,7 +2679,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>ArenaPeriodStartEvent</class>
@@ -2809,7 +2690,6 @@
 						<type>EArenaPeriodT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -2831,7 +2711,6 @@
 			<block>
 				<class>Counter</class>
 				<id>Counter_1</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>count</name>
@@ -2866,12 +2745,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_11</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -3000,7 +2877,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -3013,7 +2889,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -3026,7 +2901,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -3038,7 +2912,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -3051,19 +2924,14 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Acos</class>
 				<id>Acos_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>AbsoluteFloat</class>
 				<id>AbsoluteFloat_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>VectorDotProduct</class>
@@ -3075,7 +2943,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>AddFloat</class>
@@ -3087,13 +2954,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareFloats</class>
 				<id>CompareFloats_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -3106,7 +2970,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -3119,13 +2982,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -3137,7 +2997,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -3150,13 +3009,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_5</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -3169,18 +3025,14 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>HideHint</class>
 				<id>HideHint_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_6</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -3191,14 +3043,10 @@
 			<block>
 				<class>GetPlayerVehicleGun</class>
 				<id>GetPlayerVehicleGun_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetPlayerVehicleGun</class>
 				<id>GetPlayerVehicleGun_4</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SelectHint</class>
@@ -3210,7 +3058,6 @@
 						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -3241,12 +3088,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Repeat</class>
 				<id>Repeat_3</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>interval</name>
@@ -3274,8 +3119,6 @@
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_12</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -3297,7 +3140,6 @@
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_9</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -3316,7 +3158,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -3382,12 +3223,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>TriggerExternal</class>
 				<id>TriggerExternal_2</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>eventID</name>
@@ -3402,7 +3241,6 @@
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_1</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -3420,12 +3258,10 @@
 						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>TriggerExternal</class>
 				<id>TriggerExternal_1</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>eventID</name>
@@ -3478,18 +3314,14 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_10</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Counter</class>
 				<id>Counter_5</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>count</name>
@@ -3507,13 +3339,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_4</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Timer</class>
@@ -3535,13 +3364,10 @@
 			<block>
 				<class>OnPlayerVehicleAreaTrigger</class>
 				<id>OnPlayerVehicleAreaTrigger_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_17</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -3611,7 +3437,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -3641,7 +3466,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -3654,12 +3478,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>LogicGate</class>
 				<id>LogicGate_3</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>valueAtStart</name>
@@ -3670,7 +3492,6 @@
 			<block>
 				<class>OnPlayerVehicleAreaTrigger</class>
 				<id>OnPlayerVehicleAreaTrigger_2</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>maxCount</name>
@@ -3689,7 +3510,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -3701,12 +3521,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>LogicGate</class>
 				<id>LogicGate_1</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>valueAtStart</name>
@@ -3717,8 +3535,6 @@
 			<block>
 				<class>OnPlayerVehicleAreaTrigger</class>
 				<id>OnPlayerVehicleAreaTrigger_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -3744,7 +3560,6 @@
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_4</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -3763,7 +3578,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -3786,8 +3600,6 @@
 			<block>
 				<class>OnPlayerSnipeMode</class>
 				<id>OnPlayerSnipeMode_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -3799,13 +3611,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -3817,7 +3626,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>And</class>
@@ -3829,7 +3637,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>SetVariable</class>
@@ -3859,7 +3666,6 @@
 						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>SelectHint</class>
@@ -3871,7 +3677,6 @@
 						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -3883,12 +3688,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>LogicGate</class>
 				<id>LogicGate_2</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>valueAtStart</name>
@@ -3906,7 +3709,6 @@
 						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -3935,7 +3737,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -3947,12 +3748,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_5</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -3963,14 +3762,10 @@
 			<block>
 				<class>OnPlayerSnipeMode</class>
 				<id>OnPlayerSnipeMode_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>OnPlayerSnipeMode</class>
 				<id>OnPlayerSnipeMode_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SelectHint</class>
@@ -3982,7 +3777,6 @@
 						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4011,7 +3805,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4040,13 +3833,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_5</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4085,8 +3875,6 @@
 			<block>
 				<class>If</class>
 				<id>If_18</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4176,7 +3964,6 @@
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_12</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -4195,7 +3982,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -4208,7 +3994,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -4221,7 +4006,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -4234,7 +4018,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -4247,13 +4030,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_17</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4283,7 +4063,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -4295,12 +4074,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>OnPlayerVehicleDetectEnemy</class>
 				<id>OnPlayerVehicleDetectEnemy_1</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>maxCount</name>
@@ -4327,7 +4104,6 @@
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_7</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -4366,13 +4142,10 @@
 						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>HideHint</class>
 				<id>HideHint_4</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SelectHint</class>
@@ -4384,7 +4157,6 @@
 						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4406,8 +4178,6 @@
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_6</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4429,7 +4199,6 @@
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_13</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -4465,7 +4234,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4487,8 +4255,6 @@
 			<block>
 				<class>If</class>
 				<id>If_6</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -4500,18 +4266,14 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_9</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_10</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -4522,14 +4284,10 @@
 			<block>
 				<class>OnAnyVehicleDamaged</class>
 				<id>OnAnyVehicleDamaged_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>IsVehicleValid</class>
 				<id>IsVehicleValid_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>And</class>
@@ -4541,37 +4299,26 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>IsVehicleValid</class>
 				<id>IsVehicleValid_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVehicleTeam</class>
 				<id>GetVehicleTeam_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareIntegers</class>
 				<id>CompareIntegers_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Not</class>
 				<id>Not_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVehicleTeam</class>
 				<id>GetVehicleTeam_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>And</class>
@@ -4583,25 +4330,18 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>HideHint</class>
 				<id>HideHint_5</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareVehicles</class>
 				<id>CompareVehicles_1</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Get Player Vehicle</class>
 				<id>Get Player Vehicle_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>SelectHint</class>
@@ -4613,19 +4353,14 @@
 						<type>StringT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_7</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>If</class>
 				<id>If_8</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -4637,18 +4372,14 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>OnAnyVehicleDestroyed</class>
 				<id>OnAnyVehicleDestroyed_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_8</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -4659,19 +4390,14 @@
 			<block>
 				<class>IsVehicleValid</class>
 				<id>IsVehicleValid_7</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVehicleTeam</class>
 				<id>GetVehicleTeam_4</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>CompareIntegers</class>
 				<id>CompareIntegers_11</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>b</name>
@@ -4699,8 +4425,6 @@
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_7</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -4712,7 +4436,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4763,7 +4486,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4853,8 +4575,6 @@
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_8</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4884,12 +4604,10 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_14</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -4908,7 +4626,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4938,7 +4655,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -4960,19 +4676,14 @@
 			<block>
 				<class>If</class>
 				<id>If_25</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_9</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Counter</class>
 				<id>Counter_4</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>count</name>
@@ -4983,7 +4694,6 @@
 			<block>
 				<class>LogicGate</class>
 				<id>LogicGate_5</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>valueAtStart</name>
@@ -5001,13 +4711,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>OnPlayerVehicleDiscreteShoot</class>
 				<id>OnPlayerVehicleDiscreteShoot_2</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -5046,8 +4753,6 @@
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_3</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -5069,7 +4774,6 @@
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_15</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -5080,7 +4784,6 @@
 			<block>
 				<class>FlowGate</class>
 				<id>FlowGate_18</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>openAtStart</name>
@@ -5099,7 +4802,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -5112,7 +4814,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -5125,7 +4826,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -5138,7 +4838,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -5160,7 +4859,6 @@
 			<block>
 				<class>RandomFloat</class>
 				<id>RandomFloat_2</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>a</name>
@@ -5182,7 +4880,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Timer</class>
@@ -5228,12 +4925,10 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>TriggerExternal</class>
 				<id>TriggerExternal_3</id>
-				<params/>
 				<slots>
 					<slot>
 						<name>eventID</name>
@@ -5299,8 +4994,6 @@
 			<block>
 				<class>DoOnce</class>
 				<id>DoOnce_10</id>
-				<params/>
-				<slots/>
 			</block>
 			<block>
 				<class>Sequence</class>
@@ -5312,7 +5005,6 @@
 						<type>IntT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -5410,7 +5102,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -5423,7 +5114,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -5436,7 +5126,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -5449,7 +5138,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>GetVariable</class>
@@ -5462,7 +5150,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 			<block>
 				<class>Macro</class>
@@ -5509,7 +5196,6 @@
 						<type>TypeT</type>
 					</param>
 				</params>
-				<slots/>
 			</block>
 		</blocks>
 		<connections>
@@ -5749,50 +5435,74 @@
 			</connection>
 			<connection>
 				<from>Choice_2</from>
-				<input>in</input>
-				<to>PlayVoiceover_58</to>
+				<input>PlayVO</input>
+				<to>Macro_78</to>
 				<output>o0</output>
 			</connection>
 			<connection>
 				<from>GetVariable_68</from>
 				<input>vehicle</input>
-				<to>PlayVoiceover_58</to>
+				<to>Macro_78</to>
 				<output>value</output>
 			</connection>
 			<connection>
 				<from>Choice_2</from>
-				<input>in</input>
-				<to>PlayVoiceover_59</to>
+				<input>PlayVO</input>
+				<to>Macro_79</to>
 				<output>o1</output>
 			</connection>
 			<connection>
 				<from>GetVariable_68</from>
 				<input>vehicle</input>
-				<to>PlayVoiceover_59</to>
+				<to>Macro_79</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>GetVariable_89</from>
+				<input>vehicle</input>
+				<to>IsVehicleValid_10</to>
 				<output>value</output>
 			</connection>
 			<connection>
 				<from>Choice_2</from>
-				<input>in</input>
-				<to>PlayVoiceover_60</to>
+				<input>PlayVO</input>
+				<to>Macro_80</to>
 				<output>o2</output>
 			</connection>
 			<connection>
 				<from>GetVariable_68</from>
 				<input>vehicle</input>
-				<to>PlayVoiceover_60</to>
+				<to>Macro_80</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>IsVehicleValid_10</from>
+				<input>i1</input>
+				<to>And_5</to>
+				<output>res</output>
+			</connection>
+			<connection>
+				<from>IsVehicleValid_11</from>
+				<input>i2</input>
+				<to>And_5</to>
+				<output>res</output>
+			</connection>
+			<connection>
+				<from>GetVariable_90</from>
+				<input>vehicle</input>
+				<to>IsVehicleValid_11</to>
 				<output>value</output>
 			</connection>
 			<connection>
 				<from>Choice_2</from>
-				<input>in</input>
-				<to>PlayVoiceover_61</to>
+				<input>PlayVO</input>
+				<to>Macro_81</to>
 				<output>o3</output>
 			</connection>
 			<connection>
 				<from>GetVariable_68</from>
 				<input>vehicle</input>
-				<to>PlayVoiceover_61</to>
+				<to>Macro_81</to>
 				<output>value</output>
 			</connection>
 			<connection>
@@ -5806,6 +5516,18 @@
 				<input>input</input>
 				<to>Sequence_18</to>
 				<output>event0</output>
+			</connection>
+			<connection>
+				<from>Repeat_4</from>
+				<input>input</input>
+				<to>If_28</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>And_5</from>
+				<input>value</input>
+				<to>If_28</to>
+				<output>res</output>
 			</connection>
 			<connection>
 				<from>Sequence_18</from>
@@ -5844,12 +5566,6 @@
 				<output>completed</output>
 			</connection>
 			<connection>
-				<from>Repeat_4</from>
-				<input>input</input>
-				<to>Sequence_21</to>
-				<output>out</output>
-			</connection>
-			<connection>
 				<from>Sequence_23</from>
 				<input>in_</input>
 				<to>Macro_27</to>
@@ -5862,15 +5578,21 @@
 				<output>event0</output>
 			</connection>
 			<connection>
+				<from>If_28</from>
+				<input>input</input>
+				<to>Sequence_21</to>
+				<output>true</output>
+			</connection>
+			<connection>
 				<from>Choice_2</from>
-				<input>in</input>
-				<to>PlayVoiceover_62</to>
+				<input>PlayVO</input>
+				<to>Macro_82</to>
 				<output>o4</output>
 			</connection>
 			<connection>
 				<from>GetVariable_68</from>
 				<input>vehicle</input>
-				<to>PlayVoiceover_62</to>
+				<to>Macro_82</to>
 				<output>value</output>
 			</connection>
 			<connection>
@@ -5886,45 +5608,15 @@
 				<output>res</output>
 			</connection>
 			<connection>
-				<from>GetVariable_79</from>
-				<input>a</input>
-				<to>Not_1</to>
-				<output>value</output>
-			</connection>
-			<connection>
-				<from>Sequence_18</from>
-				<input>input</input>
-				<to>SetVariable_27</to>
-				<output>o0</output>
-			</connection>
-			<connection>
-				<from>Sequence_21</from>
-				<input>input</input>
-				<to>SetVariable_27</to>
-				<output>o1</output>
-			</connection>
-			<connection>
-				<from>GetVehicleTransform_2</from>
-				<input>value</input>
-				<to>SetVariable_27</to>
-				<output>position</output>
-			</connection>
-			<connection>
-				<from>GetVariable_66</from>
-				<input>vehicle</input>
-				<to>GetVehicleTransform_2</to>
-				<output>value</output>
-			</connection>
-			<connection>
 				<from>Choice_2</from>
-				<input>in</input>
-				<to>PlayVoiceover_63</to>
+				<input>PlayVO</input>
+				<to>Macro_83</to>
 				<output>o5</output>
 			</connection>
 			<connection>
 				<from>GetVariable_69</from>
 				<input>vehicle</input>
-				<to>PlayVoiceover_63</to>
+				<to>Macro_83</to>
 				<output>value</output>
 			</connection>
 			<connection>
@@ -5934,76 +5626,82 @@
 				<output>res</output>
 			</connection>
 			<connection>
-				<from>SetVariable_27</from>
+				<from>Sequence_21</from>
 				<input>input</input>
-				<to>SetVariable_28</to>
-				<output>out</output>
+				<to>SetVariable_27</to>
+				<output>o1</output>
 			</connection>
 			<connection>
-				<from>GetVehicleTransform_5</from>
+				<from>Sequence_18</from>
+				<input>input</input>
+				<to>SetVariable_27</to>
+				<output>o0</output>
+			</connection>
+			<connection>
+				<from>GetVehicleTransform_2</from>
 				<input>value</input>
-				<to>SetVariable_28</to>
+				<to>SetVariable_27</to>
 				<output>position</output>
 			</connection>
 			<connection>
-				<from>PlayVoiceover_62</from>
+				<from>Macro_78</from>
 				<input>input</input>
 				<to>FlowGate_16</to>
-				<output>finished</output>
+				<output>Finished</output>
 			</connection>
 			<connection>
-				<from>PlayVoiceover_58</from>
+				<from>Macro_79</from>
 				<input>input</input>
 				<to>FlowGate_16</to>
-				<output>finished</output>
+				<output>Finished</output>
 			</connection>
 			<connection>
-				<from>PlayVoiceover_65</from>
+				<from>Macro_80</from>
 				<input>input</input>
 				<to>FlowGate_16</to>
-				<output>finished</output>
+				<output>Finished</output>
 			</connection>
 			<connection>
-				<from>PlayVoiceover_60</from>
+				<from>Macro_81</from>
 				<input>input</input>
 				<to>FlowGate_16</to>
-				<output>finished</output>
+				<output>Finished</output>
 			</connection>
 			<connection>
-				<from>PlayVoiceover_66</from>
+				<from>Macro_82</from>
 				<input>input</input>
 				<to>FlowGate_16</to>
-				<output>finished</output>
+				<output>Finished</output>
 			</connection>
 			<connection>
-				<from>PlayVoiceover_59</from>
+				<from>Macro_83</from>
 				<input>input</input>
 				<to>FlowGate_16</to>
-				<output>finished</output>
+				<output>Finished</output>
 			</connection>
 			<connection>
-				<from>PlayVoiceover_64</from>
+				<from>Macro_84</from>
 				<input>input</input>
 				<to>FlowGate_16</to>
-				<output>finished</output>
+				<output>Finished</output>
 			</connection>
 			<connection>
-				<from>PlayVoiceover_61</from>
+				<from>Macro_85</from>
 				<input>input</input>
 				<to>FlowGate_16</to>
-				<output>finished</output>
+				<output>Finished</output>
 			</connection>
 			<connection>
-				<from>PlayVoiceover_63</from>
+				<from>Macro_86</from>
 				<input>input</input>
 				<to>FlowGate_16</to>
-				<output>finished</output>
+				<output>Finished</output>
 			</connection>
 			<connection>
-				<from>PlayVoiceover_67</from>
+				<from>Macro_87</from>
 				<input>input</input>
 				<to>FlowGate_16</to>
-				<output>finished</output>
+				<output>Finished</output>
 			</connection>
 			<connection>
 				<from>Sequence_23</from>
@@ -6019,20 +5717,20 @@
 			</connection>
 			<connection>
 				<from>Choice_2</from>
-				<input>in</input>
-				<to>PlayVoiceover_64</to>
+				<input>PlayVO</input>
+				<to>Macro_84</to>
 				<output>o6</output>
 			</connection>
 			<connection>
 				<from>GetVariable_69</from>
 				<input>vehicle</input>
-				<to>PlayVoiceover_64</to>
+				<to>Macro_84</to>
 				<output>value</output>
 			</connection>
 			<connection>
-				<from>GetVariable_67</from>
+				<from>GetVariable_66</from>
 				<input>vehicle</input>
-				<to>GetVehicleTransform_5</to>
+				<to>GetVehicleTransform_2</to>
 				<output>value</output>
 			</connection>
 			<connection>
@@ -6073,49 +5771,55 @@
 			</connection>
 			<connection>
 				<from>Choice_2</from>
-				<input>in</input>
-				<to>PlayVoiceover_65</to>
+				<input>PlayVO</input>
+				<to>Macro_85</to>
 				<output>o7</output>
 			</connection>
 			<connection>
 				<from>GetVariable_69</from>
 				<input>vehicle</input>
-				<to>PlayVoiceover_65</to>
+				<to>Macro_85</to>
 				<output>value</output>
 			</connection>
 			<connection>
-				<from>Not_1</from>
-				<input>i1</input>
-				<to>And_2</to>
-				<output>res</output>
+				<from>SetVariable_27</from>
+				<input>input</input>
+				<to>SetVariable_28</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>GetVehicleTransform_5</from>
+				<input>value</input>
+				<to>SetVariable_28</to>
+				<output>position</output>
 			</connection>
 			<connection>
 				<from>CompareIntegers_2</from>
-				<input>i2</input>
+				<input>i1</input>
 				<to>And_2</to>
 				<output>greater</output>
 			</connection>
 			<connection>
 				<from>CompareIntegers_4</from>
-				<input>i3</input>
+				<input>i2</input>
 				<to>And_2</to>
 				<output>greater</output>
 			</connection>
 			<connection>
 				<from>CompareFloats_2</from>
-				<input>i4</input>
+				<input>i3</input>
 				<to>And_2</to>
 				<output>less</output>
 			</connection>
 			<connection>
 				<from>CompareFloats_5</from>
-				<input>i5</input>
+				<input>i4</input>
 				<to>And_2</to>
 				<output>less</output>
 			</connection>
 			<connection>
 				<from>LogicGate_4</from>
-				<input>i6</input>
+				<input>i5</input>
 				<to>And_2</to>
 				<output>value</output>
 			</connection>
@@ -6126,15 +5830,21 @@
 				<output>res</output>
 			</connection>
 			<connection>
+				<from>GetVariable_67</from>
+				<input>vehicle</input>
+				<to>GetVehicleTransform_5</to>
+				<output>value</output>
+			</connection>
+			<connection>
 				<from>Choice_2</from>
-				<input>in</input>
-				<to>PlayVoiceover_66</to>
+				<input>PlayVO</input>
+				<to>Macro_86</to>
 				<output>o8</output>
 			</connection>
 			<connection>
 				<from>GetVariable_69</from>
 				<input>vehicle</input>
-				<to>PlayVoiceover_66</to>
+				<to>Macro_86</to>
 				<output>value</output>
 			</connection>
 			<connection>
@@ -6151,14 +5861,14 @@
 			</connection>
 			<connection>
 				<from>Choice_2</from>
-				<input>in</input>
-				<to>PlayVoiceover_67</to>
+				<input>PlayVO</input>
+				<to>Macro_87</to>
 				<output>o9</output>
 			</connection>
 			<connection>
 				<from>GetVariable_69</from>
 				<input>vehicle</input>
-				<to>PlayVoiceover_67</to>
+				<to>Macro_87</to>
 				<output>value</output>
 			</connection>
 			<connection>
@@ -8241,7 +7951,6 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>Sequence</class>
@@ -8253,12 +7962,10 @@
 								<type>IntT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>FlowGate</class>
 						<id>FlowGate_2</id>
-						<params/>
 						<slots>
 							<slot>
 								<name>openAtStart</name>
@@ -8289,7 +7996,6 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>Sequence</class>
@@ -8301,7 +8007,6 @@
 								<type>IntT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -8326,7 +8031,6 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>Sequence</class>
@@ -8338,7 +8042,6 @@
 								<type>IntT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -8363,7 +8066,6 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroOutput</class>
@@ -8380,7 +8082,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>Sequence</class>
@@ -8392,7 +8093,6 @@
 								<type>IntT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>Delay</class>
@@ -8414,7 +8114,6 @@
 					<block>
 						<class>FlowGate</class>
 						<id>FlowGate_3</id>
-						<params/>
 						<slots>
 							<slot>
 								<name>openAtStart</name>
@@ -8548,7 +8247,6 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>Sequence</class>
@@ -8560,7 +8258,6 @@
 								<type>IntT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>ShowHint</class>
@@ -8581,7 +8278,6 @@
 					<block>
 						<class>Counter</class>
 						<id>Counter_2</id>
-						<params/>
 						<slots>
 							<slot>
 								<name>count</name>
@@ -8609,7 +8305,6 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -8634,7 +8329,6 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>Sequence</class>
@@ -8646,12 +8340,10 @@
 								<type>IntT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>Counter</class>
 						<id>Counter_3</id>
-						<params/>
 						<slots>
 							<slot>
 								<name>count</name>
@@ -8662,8 +8354,6 @@
 					<block>
 						<class>HideHint</class>
 						<id>HideHint_3</id>
-						<params/>
-						<slots/>
 					</block>
 				</blocks>
 				<connections>
@@ -8756,11 +8446,6 @@
 								<name>Is Const</name>
 								<type>BoolT</type>
 							</param>
-							<param>
-								false
-								<name>Is Global</name>
-								<type>BoolT</type>
-							</param>
 						</params>
 						<slots>
 							<slot>
@@ -8772,8 +8457,6 @@
 					<block>
 						<class>GetVehicleLabel</class>
 						<id>GetVehicleLabel_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -8798,12 +8481,10 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>CompareString</class>
 						<id>CompareString_3</id>
-						<params/>
 						<slots>
 							<slot>
 								<name>no_case</name>
@@ -8814,14 +8495,10 @@
 					<block>
 						<class>If</class>
 						<id>If_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>OnPlayerVehicleDetectEnemy</class>
 						<id>OnPlayerVehicleDetectEnemy_2</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroOutput</class>
@@ -8838,7 +8515,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>SetVariable</class>
@@ -8851,13 +8527,10 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>If</class>
 						<id>If_3</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroOutput</class>
@@ -8874,7 +8547,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>SetVariable</class>
@@ -8887,7 +8559,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>GetVariable</class>
@@ -8900,7 +8571,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroOutput</class>
@@ -8917,7 +8587,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 				</blocks>
 				<connections>
@@ -9020,7 +8689,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -9067,42 +8735,30 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>If</class>
 						<id>If_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>If</class>
 						<id>If_3</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>OnAnyVehicleDestroyed</class>
 						<id>OnAnyVehicleDestroyed_7</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>Counter</class>
 						<id>Counter_3</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>IsVehicleValid</class>
 						<id>IsVehicleValid_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>CompareIntegers</class>
 						<id>CompareIntegers_3</id>
-						<params/>
 						<slots>
 							<slot>
 								<name>b</name>
@@ -9120,13 +8776,10 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>GetVehicleLabel</class>
 						<id>GetVehicleLabel_1</id>
-						<params/>
-						<slots/>
 					</block>
 				</blocks>
 				<connections>
@@ -9228,30 +8881,22 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>If</class>
 						<id>If_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>OnPlayerVehicleDetectEnemy</class>
 						<id>OnPlayerVehicleDetectEnemy_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>GetVehicleLabel</class>
 						<id>GetVehicleLabel_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>CompareString</class>
 						<id>CompareString_1</id>
-						<params/>
 						<slots>
 							<slot>
 								<name>no_case</name>
@@ -9279,7 +8924,6 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 				</blocks>
 				<connections>
@@ -9418,7 +9062,6 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>SetVariable</class>
@@ -9431,13 +9074,10 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>If</class>
 						<id>If_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -9459,12 +9099,10 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>For</class>
 						<id>For_1</id>
-						<params/>
 						<slots>
 							<slot>
 								<name>start</name>
@@ -9483,13 +9121,10 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>RandomInteger</class>
 						<id>RandomInteger_3</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>ArrayVariableGet</class>
@@ -9502,7 +9137,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>ArrayVariableFind</class>
@@ -9525,7 +9159,6 @@
 					<block>
 						<class>CompareIntegers</class>
 						<id>CompareIntegers_3</id>
-						<params/>
 						<slots>
 							<slot>
 								<name>b</name>
@@ -9561,7 +9194,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>ArrayVariableLength</class>
@@ -9574,7 +9206,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -9596,12 +9227,10 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>SubtractInteger</class>
 						<id>SubtractInteger_5</id>
-						<params/>
 						<slots>
 							<slot>
 								<name>b</name>
@@ -9624,7 +9253,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>ArrayVariableSet</class>
@@ -9637,7 +9265,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>GetVariable</class>
@@ -9650,7 +9277,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>GetVariable</class>
@@ -9663,7 +9289,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroOutput</class>
@@ -9680,7 +9305,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 				</blocks>
 				<connections>
@@ -9841,19 +9465,14 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>If</class>
 						<id>If_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>IsVehicleValid</class>
 						<id>IsVehicleValid_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroOutput</class>
@@ -9870,7 +9489,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>SetVariable</class>
@@ -9910,13 +9528,10 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>PlayVoiceover</class>
 						<id>PlayVoiceover_71</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroOutput</class>
@@ -9933,13 +9548,10 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>PlayVoiceover</class>
 						<id>PlayVoiceover_11</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>SetVariable</class>
@@ -9970,7 +9582,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -10002,8 +9613,6 @@
 					<block>
 						<class>GameTime</class>
 						<id>GameTime_5</id>
-						<params/>
-						<slots/>
 					</block>
 				</blocks>
 				<connections>
@@ -10131,12 +9740,10 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>Repeat</class>
 						<id>Repeat_2</id>
-						<params/>
 						<slots>
 							<slot>
 								<name>interval</name>
@@ -10147,20 +9754,14 @@
 					<block>
 						<class>Not</class>
 						<id>Not_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>CollideSegment</class>
 						<id>CollideSegment_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>GetSpaceId</class>
 						<id>GetSpaceId_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -10185,13 +9786,10 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>GetPlayerVehicleGun</class>
 						<id>GetPlayerVehicleGun_2</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>AddVector</class>
@@ -10247,7 +9845,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>SubtractVector</class>
@@ -10259,7 +9856,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -10284,13 +9880,10 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>GetVehicleTransform</class>
 						<id>GetVehicleTransform_3</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroOutput</class>
@@ -10307,13 +9900,10 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>If</class>
 						<id>If_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>VectorDotProduct</class>
@@ -10325,19 +9915,14 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>GetCamera</class>
 						<id>GetCamera_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>CompareFloats</class>
 						<id>CompareFloats_2</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>And</class>
@@ -10349,7 +9934,6 @@
 								<type>IntT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -10371,7 +9955,6 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>NormalizeVector</class>
@@ -10383,7 +9966,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>SubtractVector</class>
@@ -10395,7 +9977,6 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroOutput</class>
@@ -10412,19 +9993,14 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>GetVehicleTransform</class>
 						<id>GetVehicleTransform_4</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>Get Player Vehicle</class>
 						<id>Get Player Vehicle_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>VectorDotProduct</class>
@@ -10436,19 +10012,14 @@
 								<type>TypeT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 					<block>
 						<class>CompareFloats</class>
 						<id>CompareFloats_3</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>GetPlayerVehicleGun</class>
 						<id>GetPlayerVehicleGun_1</id>
-						<params/>
-						<slots/>
 					</block>
 					<block>
 						<class>MacroInput</class>
@@ -10470,7 +10041,6 @@
 								<type>StringT</type>
 							</param>
 						</params>
-						<slots/>
 					</block>
 				</blocks>
 				<connections>
@@ -10665,6 +10235,450 @@
 						<input>b</input>
 						<to>CompareFloats_3</to>
 						<output>gunMinCos</output>
+					</connection>
+				</connections>
+			</macro>
+			<macro>
+				<name>PlayMinorVO</name>
+				<blocks>
+					<block>
+						<class>Sequence</class>
+						<id>Sequence_92</id>
+						<params>
+							<param>
+								2
+								<name>Output Count</name>
+								<type>IntT</type>
+							</param>
+						</params>
+					</block>
+					<block>
+						<class>MacroOutput</class>
+						<id>MacroOutput_1</id>
+						<params>
+							<param>
+								Out
+								<name>Output Name</name>
+								<type>StringT</type>
+							</param>
+							<param>
+								EventT
+								<name>Output Type</name>
+								<type>TypeT</type>
+							</param>
+						</params>
+					</block>
+					<block>
+						<class>SetVariable</class>
+						<id>SetVariable_27</id>
+						<buddy>Variable_22</buddy>
+						<params>
+							<param>
+								BoolT
+								<name>Variable Type</name>
+								<type>TypeT</type>
+							</param>
+						</params>
+						<slots>
+							<slot>
+								<name>value</name>
+								<const>\true\</const>
+							</slot>
+						</slots>
+					</block>
+					<block>
+						<class>MacroInput</class>
+						<id>MacroInput_1</id>
+						<params>
+							<param>
+								PlayVO
+								<name>Input Name</name>
+								<type>StringT</type>
+							</param>
+							<param>
+								EventT
+								<name>Input Type</name>
+								<type>TypeT</type>
+							</param>
+							<param>
+								Default
+								<name>Input Editor</name>
+								<type>StringT</type>
+							</param>
+						</params>
+					</block>
+					<block>
+						<class>If</class>
+						<id>If_50</id>
+					</block>
+					<block>
+						<class>FlowGate</class>
+						<id>FlowGate_19</id>
+						<slots>
+							<slot>
+								<name>openAtStart</name>
+								<const>\true\</const>
+							</slot>
+						</slots>
+					</block>
+					<block>
+						<class>If</class>
+						<id>If_61</id>
+					</block>
+					<block>
+						<class>If</class>
+						<id>If_71</id>
+					</block>
+					<block>
+						<class>Sequence</class>
+						<id>Sequence_70</id>
+						<params>
+							<param>
+								3
+								<name>Output Count</name>
+								<type>IntT</type>
+							</param>
+						</params>
+					</block>
+					<block>
+						<class>PlayVoiceover</class>
+						<id>PlayVoiceover_3</id>
+					</block>
+					<block>
+						<class>GetVariable</class>
+						<id>GetVariable_184</id>
+						<buddy>Variable_22</buddy>
+						<params>
+							<param>
+								BoolT
+								<name>Variable Type</name>
+								<type>TypeT</type>
+							</param>
+						</params>
+					</block>
+					<block>
+						<class>ArenaPeriodStartEvent</class>
+						<id>ArenaPeriodStartEvent_5</id>
+						<params>
+							<param>
+								Afterbattle
+								<name>Period</name>
+								<type>EArenaPeriodT</type>
+							</param>
+						</params>
+					</block>
+					<block>
+						<class>IsVehicleValid</class>
+						<id>IsVehicleValid_15</id>
+					</block>
+					<block>
+						<class>CompareFloats</class>
+						<id>CompareFloats_5</id>
+						<slots>
+							<slot>
+								<name>b</name>
+								<const>\0.000000\</const>
+							</slot>
+						</slots>
+					</block>
+					<block>
+						<class>GetVehicleHealth</class>
+						<id>GetVehicleHealth_2</id>
+					</block>
+					<block>
+						<class>MacroInput</class>
+						<id>MacroInput_19</id>
+						<params>
+							<param>
+								vehicle
+								<name>Input Name</name>
+								<type>StringT</type>
+							</param>
+							<param>
+								VehicleT
+								<name>Input Type</name>
+								<type>TypeT</type>
+							</param>
+							<param>
+								Default
+								<name>Input Editor</name>
+								<type>StringT</type>
+							</param>
+						</params>
+					</block>
+					<block>
+						<class>PlayVoiceover</class>
+						<id>PlayVoiceover_2</id>
+					</block>
+					<block>
+						<class>MacroOutput</class>
+						<id>MacroOutput_2</id>
+						<params>
+							<param>
+								Finished
+								<name>Output Name</name>
+								<type>StringT</type>
+							</param>
+							<param>
+								EventT
+								<name>Output Type</name>
+								<type>TypeT</type>
+							</param>
+						</params>
+					</block>
+					<block>
+						<class>SetVariable</class>
+						<id>SetVariable_28</id>
+						<buddy>Variable_22</buddy>
+						<params>
+							<param>
+								BoolT
+								<name>Variable Type</name>
+								<type>TypeT</type>
+							</param>
+						</params>
+						<slots>
+							<slot>
+								<name>value</name>
+								<const>\false\</const>
+							</slot>
+						</slots>
+					</block>
+					<block>
+						<class>MacroInput</class>
+						<id>MacroInput_3</id>
+						<params>
+							<param>
+								voicover
+								<name>Input Name</name>
+								<type>StringT</type>
+							</param>
+							<param>
+								StringT
+								<name>Input Type</name>
+								<type>TypeT</type>
+							</param>
+							<param>
+								Default
+								<name>Input Editor</name>
+								<type>StringT</type>
+							</param>
+						</params>
+						<slots>
+							<slot>
+								<name>required</name>
+								<const>\true\</const>
+							</slot>
+						</slots>
+					</block>
+					<block>
+						<class>DoOnce</class>
+						<id>DoOnce_16</id>
+					</block>
+					<block>
+						<class>Timer</class>
+						<id>Timer_52</id>
+						<params>
+							<param>
+								1
+								<name>Timer Count</name>
+								<type>IntT</type>
+							</param>
+						</params>
+						<slots>
+							<slot>
+								<name>time0</name>
+								<const>\10.000000\</const>
+							</slot>
+						</slots>
+					</block>
+				</blocks>
+				<connections>
+					<connection>
+						<from>If_71</from>
+						<input>input</input>
+						<to>Sequence_92</to>
+						<output>true</output>
+					</connection>
+					<connection>
+						<from>SetVariable_27</from>
+						<input>Out</input>
+						<to>MacroOutput_1</to>
+						<output>out</output>
+					</connection>
+					<connection>
+						<from>Sequence_92</from>
+						<input>Out</input>
+						<to>MacroOutput_1</to>
+						<output>o0</output>
+					</connection>
+					<connection>
+						<from>PlayVoiceover_2</from>
+						<input>input</input>
+						<to>SetVariable_27</to>
+						<output>out</output>
+					</connection>
+					<connection>
+						<from>PlayVoiceover_3</from>
+						<input>input</input>
+						<to>SetVariable_27</to>
+						<output>out</output>
+					</connection>
+					<connection>
+						<from>FlowGate_19</from>
+						<input>input</input>
+						<to>If_50</to>
+						<output>out</output>
+					</connection>
+					<connection>
+						<from>GetVariable_184</from>
+						<input>value</input>
+						<to>If_50</to>
+						<output>value</output>
+					</connection>
+					<connection>
+						<from>MacroInput_1</from>
+						<input>input</input>
+						<to>FlowGate_19</to>
+						<output>PlayVO</output>
+					</connection>
+					<connection>
+						<from>ArenaPeriodStartEvent_5</from>
+						<input>close</input>
+						<to>FlowGate_19</to>
+						<output>start</output>
+					</connection>
+					<connection>
+						<from>Sequence_70</from>
+						<input>input</input>
+						<to>If_61</to>
+						<output>o0</output>
+					</connection>
+					<connection>
+						<from>IsVehicleValid_15</from>
+						<input>value</input>
+						<to>If_61</to>
+						<output>res</output>
+					</connection>
+					<connection>
+						<from>If_61</from>
+						<input>input</input>
+						<to>If_71</to>
+						<output>true</output>
+					</connection>
+					<connection>
+						<from>CompareFloats_5</from>
+						<input>value</input>
+						<to>If_71</to>
+						<output>equal</output>
+					</connection>
+					<connection>
+						<from>If_50</from>
+						<input>input</input>
+						<to>Sequence_70</to>
+						<output>false</output>
+					</connection>
+					<connection>
+						<from>If_71</from>
+						<input>in</input>
+						<to>PlayVoiceover_3</to>
+						<output>false</output>
+					</connection>
+					<connection>
+						<from>MacroInput_19</from>
+						<input>vehicle</input>
+						<to>PlayVoiceover_3</to>
+						<output>vehicle</output>
+					</connection>
+					<connection>
+						<from>MacroInput_3</from>
+						<input>voiceover</input>
+						<to>PlayVoiceover_3</to>
+						<output>voicover</output>
+					</connection>
+					<connection>
+						<from>MacroInput_19</from>
+						<input>vehicle</input>
+						<to>IsVehicleValid_15</to>
+						<output>vehicle</output>
+					</connection>
+					<connection>
+						<from>GetVehicleHealth_2</from>
+						<input>a</input>
+						<to>CompareFloats_5</to>
+						<output>health</output>
+					</connection>
+					<connection>
+						<from>MacroInput_19</from>
+						<input>vehicle</input>
+						<to>GetVehicleHealth_2</to>
+						<output>vehicle</output>
+					</connection>
+					<connection>
+						<from>If_61</from>
+						<input>in</input>
+						<to>PlayVoiceover_2</to>
+						<output>false</output>
+					</connection>
+					<connection>
+						<from>MacroInput_3</from>
+						<input>voiceover</input>
+						<to>PlayVoiceover_2</to>
+						<output>voicover</output>
+					</connection>
+					<connection>
+						<from>DoOnce_16</from>
+						<input>Finished</input>
+						<to>MacroOutput_2</to>
+						<output>completed</output>
+					</connection>
+					<connection>
+						<from>If_50</from>
+						<input>Finished</input>
+						<to>MacroOutput_2</to>
+						<output>true</output>
+					</connection>
+					<connection>
+						<from>Sequence_92</from>
+						<input>Finished</input>
+						<to>MacroOutput_2</to>
+						<output>o1</output>
+					</connection>
+					<connection>
+						<from>PlayVoiceover_2</from>
+						<input>input</input>
+						<to>SetVariable_28</to>
+						<output>finished</output>
+					</connection>
+					<connection>
+						<from>PlayVoiceover_3</from>
+						<input>input</input>
+						<to>SetVariable_28</to>
+						<output>finished</output>
+					</connection>
+					<connection>
+						<from>SetVariable_28</from>
+						<input>input</input>
+						<to>DoOnce_16</to>
+						<output>out</output>
+					</connection>
+					<connection>
+						<from>Timer_52</from>
+						<input>input</input>
+						<to>DoOnce_16</to>
+						<output>event0</output>
+					</connection>
+					<connection>
+						<from>Sequence_70</from>
+						<input>reset</input>
+						<to>DoOnce_16</to>
+						<output>o2</output>
+					</connection>
+					<connection>
+						<from>Sequence_70</from>
+						<input>windup</input>
+						<to>Timer_52</to>
+						<output>o1</output>
 					</connection>
 				</connections>
 			</macro>
